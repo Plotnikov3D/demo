@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Студия Домов — строительство домов и бань из строганного бруса в Новосибирске</title>
+  <meta name="description" content="15 лет строим тёплые и надёжные дома и бани из строганного бруса под ключ и срубы в Новосибирске. Кредит, материнский капитал, свайный фундамент от Главфундамент." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Студия Домов — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <path d="M3 13.5L14 4.5L25 13.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6.5 11.5V23H21.5V11.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M11.5 23V16.5H16.5V23" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="logo__text">
+          <span class="logo__name">СТУДИЯ <strong>ДОМОВ</strong></span>
+          <span class="logo__sub">Новосибирск · 15 лет опыта</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#catalog" class="nav__link">Проекты</a>
+        <a href="#conditions" class="nav__link">Кредит и условия</a>
+        <a href="#quality" class="nav__link">Наши работы</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header__messengers" aria-label="Мессенджеры">
+          <a href="https://t.me/studiya_domov" target="_blank" rel="noopener" class="msg-pill msg-pill--tg" title="Написать в Telegram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.8 4.6c.3-1.2-.8-2.1-1.9-1.6L2.9 10.1c-1.1.5-1.1 2 .1 2.4l4.4 1.4 10.2-6.4c.5-.3.9.2.5.6l-8.2 7.4-.3 4.1c0 .8 1 1.2 1.6.6l2.5-2.4 4.4 3.2c.8.6 2 .2 2.2-.9l1.5-15.5z"/></svg>
+            <span>TG</span>
+          </a>
+          <a href="https://wa.me/73832137719" target="_blank" rel="noopener" class="msg-pill msg-pill--wa" title="Написать в WhatsApp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.68-.63-2.96-1.28-4.89-4.27-5.04-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.17 1.03-2.46.27-.29.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.29.15.47.12.64-.07.17-.2.74-.86.94-1.15.2-.29.39-.24.66-.15.27.1 1.72.81 2.02.96.29.15.49.22.56.34.07.12.07.71-.17 1.39z"/></svg>
+            <span>WA</span>
+          </a>
+        </div>
+        <a href="tel:+73832137719" class="header__phone">+7 (383) 213-77-19</a>
+        <a href="#contacts" class="btn btn--primary btn--sm">Оставить заявку</a>
+      </div>
+
+      <div class="header__mobile-controls">
+        <a href="tel:+73832137719" class="mobile-call-btn" aria-label="Позвонить +7 (383) 213-77-19">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu__inner">
+        <a href="#catalog" class="mobile-menu__link">Проекты и размеры</a>
+        <a href="#conditions" class="mobile-menu__link">Кредит и маткапитал</a>
+        <a href="#quality" class="mobile-menu__link">Как мы строим и работы</a>
+        <a href="#contacts" class="mobile-menu__link">Контакты</a>
+        <div class="mobile-menu__footer">
+          <a href="tel:+73832137719" class="mobile-menu__phone">+7 (383) 213-77-19</a>
+          <div class="mobile-menu__messengers">
+            <a href="https://t.me/studiya_domov" target="_blank" rel="noopener" class="btn btn--outline btn--sm">Telegram</a>
+            <a href="https://wa.me/73832137719" target="_blank" rel="noopener" class="btn btn--outline btn--sm">WhatsApp</a>
+          </div>
+          <a href="#contacts" class="btn btn--primary btn--block">Запросить смету</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ГЛАВНЫЙ ЭКРАН (HERO) -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow">
+            <span class="badge badge--green">15 лет в Новосибирске</span>
+            <span class="badge badge--wood">Под ключ и срубы</span>
+          </div>
+
+          <h1 class="hero__title">
+            Строим <span class="text-accent">дома и бани из строганного бруса</span> под ключ в Новосибирске
+          </h1>
+
+          <p class="hero__subtitle">
+            Крепкие и надёжные дома из бруса эконом-класса, дачи, бани, каркасные дома и загородные коттеджи. Работаем с кредитом и материнским капиталом.
+          </p>
+
+          <ul class="hero__pills" aria-label="Ключевые качества">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Тёплые
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Экологичные
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Долговечные
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Недорогие
+            </li>
+          </ul>
+
+          <div class="hero__cta">
+            <a href="#contacts" class="btn btn--primary btn--lg">
+              <span>Запросить расчёт сметы</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#catalog" class="btn btn--outline btn--lg">Смотреть проекты</a>
+          </div>
+
+          <div class="hero__trust">
+            <div class="trust-item">
+              <strong>15 лет</strong>
+              <span>строим в НСО</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <strong>100+ лет</strong>
+              <span>срок службы бруса</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <strong>Кредит и МСК</strong>
+              <span>материнский капитал</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-card">
+            <div class="hero-card__frame">
+              <img src="img/hero-item1.png" alt="Дом из строганного бруса под ключ — Студия Домов, Новосибирск" class="hero-card__main-img" />
+            </div>
+
+            <div class="hero-card__float hero-card__float--top">
+              <span class="float-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Ондулин-черепица</strong>
+                <span>по цене стандартного ондулина</span>
+              </div>
+            </div>
+
+            <div class="hero-card__float hero-card__float--bottom">
+              <span class="hero-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10h18"/>
+                  <path d="M6 10v10"/>
+                  <path d="M12 10v10"/>
+                  <path d="M18 10v10"/>
+                  <path d="M4 6l8-3 8 3"/>
+                  <path d="M4 20h16"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Свайный фундамент</strong>
+                <span>от партнёра «Главфундамент»</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАТАЛОГ НАПРАВЛЕНИЙ И ТИПОВЫХ РАЗМЕРОВ -->
+    <section class="section section--soft" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Типовые проекты и срубы</span>
+            <h2 class="section-title">Направления строительства «Студии Домов»</h2>
+          </div>
+          <p class="section-desc">
+            Множество вариантов планировок домов и бань. Выберите нужное направление — подготовим подробную смету и подборку планировок.
+          </p>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="img/service-1.png" alt="Дома из бруса в Новосибирске" />
+              <span class="project-card__tag">Популярное</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Дома из бруса</h3>
+              <p>Тёплые дома из строганного бруса под ключ и под усадку с естественной регуляцией влажности.</p>
+              <div class="size-chips" aria-label="Типовые размеры">
+                <span>4×5</span><span>5×5</span><span>6×6</span><span>6×8</span><span>6×12</span><span>7×7</span><span>8×8</span><span>9×9</span>
+              </div>
+              <a href="#contacts" class="btn btn--outline btn--block js-pick-project" data-project="Дом из бруса">Уточнить стоимость</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="img/service-2.png" alt="Бани из бруса под ключ" />
+              <span class="project-card__tag">Выгодная цена</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Бани из бруса</h3>
+              <p>Особый целебный микроклимат: горячий воздух насыщен природными фитонцидами хвойной древесины.</p>
+              <div class="size-chips" aria-label="Типовые размеры">
+                <span>4×4</span><span>5×5</span><span>6×4</span><span>6×6</span><span>6×8</span>
+              </div>
+              <a href="#contacts" class="btn btn--outline btn--block js-pick-project" data-project="Баня из бруса">Уточнить стоимость</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="img/service-3.png" alt="Дачные дома из бруса" />
+            </div>
+            <div class="project-card__body">
+              <h3>Дачные дома</h3>
+              <p>Уютные садовые и загородные дома для сезонного отдыха и комфортных выходных всей семьёй.</p>
+              <div class="size-chips" aria-label="Типовые размеры">
+                <span>4×5</span><span>6×6</span><span>6×8</span><span>6×9</span><span>7×7</span><span>8×8</span><span>9×9</span><span>10×10</span><span>12×10</span>
+              </div>
+              <a href="#contacts" class="btn btn--outline btn--block js-pick-project" data-project="Дачный дом из бруса">Уточнить стоимость</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="img/service-4.png" alt="Брусовые жилые дома и коттеджи" />
+            </div>
+            <div class="project-card__body">
+              <h3>Брусовые дома и коттеджи</h3>
+              <p>Просторные загородные жилые дома для круглогодичного проживания в сибирском климате.</p>
+              <div class="size-chips" aria-label="Типовые размеры">
+                <span>6×8</span><span>7×9</span><span>8×10</span><span>9×9</span><span>10×10</span><span>12×8</span><span>13×9</span>
+              </div>
+              <a href="#contacts" class="btn btn--outline btn--block js-pick-project" data-project="Брусовой коттедж">Уточнить стоимость</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="img/service-5.png" alt="Каркасные дома в Новосибирске" />
+            </div>
+            <div class="project-card__body">
+              <h3>Каркасные дома</h3>
+              <p>Современные тёплые каркасные проекты с быстрым возведением без ожидания усадки сруба.</p>
+              <div class="size-chips" aria-label="Особенности">
+                <span>Типовые проекты</span><span>Индивидуальная планировка</span>
+              </div>
+              <a href="#contacts" class="btn btn--outline btn--block js-pick-project" data-project="Каркасный дом">Уточнить стоимость</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__media">
+              <img src="img/service-6.png" alt="Эконом дома из бруса" />
+            </div>
+            <div class="project-card__body">
+              <h3>Эконом дома</h3>
+              <p>Доступные по бюджету дома из бруса эконом-класса и срубы с сохранением прочности и качества сборки.</p>
+              <div class="size-chips" aria-label="Особенности">
+                <span>Срубы</span><span>Под ключ</span><span>Кредит / МСК</span>
+              </div>
+              <a href="#contacts" class="btn btn--outline btn--block js-pick-project" data-project="Эконом дом из бруса">Уточнить стоимость</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- СПЕЦУСЛОВИЯ И ФИНАНСИРОВАНИЕ -->
+    <section class="section section--dark" id="conditions">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker section-kicker--light">Выгодные условия</span>
+            <h2 class="section-title section-title--light">Удобная оплата и проверенные комплектующие</h2>
+          </div>
+          <p class="section-desc section-desc--light">
+            Помогаем подобрать оптимальный способ финансирования и используем проверенные решения для кровли и фундамента.
+          </p>
+        </div>
+
+        <div class="conditions-grid">
+          <div class="cond-card">
+            <div class="cond-card__num">01</div>
+            <h3>Черепица Ондулин по цене стандартного</h3>
+            <p>Эстетичная и долговечная кровля для вашего дома или бани без переплаты относительно базового ондулина.</p>
+          </div>
+
+          <div class="cond-card">
+            <div class="cond-card__num">02</div>
+            <h3>Свайный фундамент от «Главфундамент»</h3>
+            <p>Надёжное основание от проверенного партнёра — многолетний опыт и качественный результат на любых грунтах НСО.</p>
+          </div>
+
+          <div class="cond-card">
+            <div class="cond-card__num">03</div>
+            <h3>Строим в кредит</h3>
+            <p>Удобные условия кредитования, чтобы начать строительство дома или бани уже в этом сезоне.</p>
+          </div>
+
+          <div class="cond-card">
+            <div class="cond-card__num">04</div>
+            <h3>Материнский капитал</h3>
+            <p>Принимаем средства материнского капитала и подробно консультируем по условиям оплаты и подготовке участка.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАК МЫ СТРОИМ И НАШИ РАБОТЫ -->
+    <section class="section" id="quality">
+      <div class="container">
+        <div class="quality-layout">
+          <div class="quality-text">
+            <span class="section-kicker">Качество и опыт 15 лет</span>
+            <h2 class="section-title">Лучшее соотношение цены и качества — дома служат более 100 лет</h2>
+            <p class="quality-lead">
+              Наша команда состоит из высококвалифицированных плотников с большим опытом работы с деревом. Мы используем современное оборудование, качественные материалы и гарантируем надёжность всех построенных объектов.
+            </p>
+
+            <div class="quality-points">
+              <div class="quality-point">
+                <strong>Здоровый микроклимат дерева</strong>
+                <p>Строганный брус естественно регулирует влажность воздуха в помещении — в доме легко дышится в любое время года.</p>
+              </div>
+              <div class="quality-point">
+                <strong>Соблюдение технологии сборки</strong>
+                <p>Аккуратная укладка межвенцового утеплителя, точная подгонка венцов и контроль каждого этапа на участке заказчика.</p>
+              </div>
+              <div class="quality-point">
+                <strong>Подготовка участка и прозрачная смета</strong>
+                <p>Заранее проговариваем условия оплаты, подготовку участка и этапы работ, чтобы вы точно знали итоговую стоимость.</p>
+              </div>
+            </div>
+
+            <a href="#contacts" class="btn btn--primary">Запросить смету на проект</a>
+          </div>
+
+          <div class="quality-gallery">
+            <figure class="q-photo q-photo--wide">
+              <img src="img/info-bg-1.png" alt="Готовый светлый интерьер дома из строганного бруса" />
+              <figcaption>Уютный и светлый интерьер дома из бруса</figcaption>
+            </figure>
+            <figure class="q-photo">
+              <img src="img/info-img-2.png" alt="Укладка джутового утеплителя при сборке сруба из бруса" />
+              <figcaption>Точная сборка венцов с утеплителем</figcaption>
+            </figure>
+            <figure class="q-photo q-photo--top-crop">
+              <img src="img/work-1.png" alt="Сборка сруба дома из строганного бруса" />
+              <figcaption>Сборка венцов и кровли на участке</figcaption>
+            </figure>
+            <figure class="q-photo q-photo--tall q-photo--house">
+              <img src="img/work-2.png" alt="Построенный дом из бруса с террасой — работа Студии Домов" />
+              <figcaption>Готовый дом из бруса в Новосибирской области</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ И БЫСТРАЯ ЗАЯВКА -->
+    <section class="section section--soft" id="contacts">
+      <div class="container contacts-grid">
+        <div class="contacts-info">
+          <span class="section-kicker">Свяжитесь с нами</span>
+          <h2 class="section-title">Обсудим ваш проект в Новосибирске</h2>
+          <p class="section-desc">
+            Позвоните нам или напишите в удобный мессенджер — подскажем по типовым планировкам, кредитованию, материнскому капиталу и подготовке участка.
+          </p>
+
+          <div class="contact-cards">
+            <a href="tel:+73832137719" class="contact-card contact-card--phone">
+              <span class="contact-card__label">Телефон в Новосибирске</span>
+              <strong class="contact-card__val">+7 (383) 213-77-19</strong>
+            </a>
+
+            <div class="contact-card">
+              <span class="contact-card__label">Регион работы</span>
+              <strong class="contact-card__val">Новосибирск и Новосибирская область</strong>
+            </div>
+          </div>
+
+          <div class="messenger-bar">
+            <a href="https://t.me/studiya_domov" target="_blank" rel="noopener" class="messenger-btn messenger-btn--tg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.8 4.6c.3-1.2-.8-2.1-1.9-1.6L2.9 10.1c-1.1.5-1.1 2 .1 2.4l4.4 1.4 10.2-6.4c.5-.3.9.2.5.6l-8.2 7.4-.3 4.1c0 .8 1 1.2 1.6.6l2.5-2.4 4.4 3.2c.8.6 2 .2 2.2-.9l1.5-15.5z"/></svg>
+              <span>Написать в Telegram</span>
+            </a>
+            <a href="https://wa.me/73832137719" target="_blank" rel="noopener" class="messenger-btn messenger-btn--wa">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.68-.63-2.96-1.28-4.89-4.27-5.04-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.17 1.03-2.46.27-.29.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.29.15.47.12.64-.07.17-.2.74-.86.94-1.15.2-.29.39-.24.66-.15.27.1 1.72.81 2.02.96.29.15.49.22.56.34.07.12.07.71-.17 1.39z"/></svg>
+              <span>Написать в WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="request-card">
+          <h3>Задать вопрос инженеру</h3>
+          <p>Оставьте контакты — перезвоним или напишем с ответом по срокам, материалам и стоимости.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="reqName">Ваше имя</label>
+              <input type="text" id="reqName" name="name" placeholder="Как к вам обращаться" autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="reqPhone">Телефон *</label>
+              <input type="tel" id="reqPhone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" required />
+            </div>
+            <div class="field">
+              <label for="reqComment">Что интересует</label>
+              <textarea id="reqComment" name="comment" rows="3" placeholder="Например: баня из бруса 6×4 под ключ или дом 6×8 в кредит"></textarea>
+            </div>
+            <p class="form-error" id="contactError" role="alert" hidden></p>
+            <div class="form-ok" id="contactOk" hidden>
+              Заявка принята (демо-режим). Мы свяжемся с вами в ближайшее время!
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Отправить вопрос</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__name logo__name--light">СТУДИЯ <strong>ДОМОВ</strong></span>
+        <p>15 лет строим дома и бани из строганного бруса в Новосибирске под ключ и срубы.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#catalog">Проекты</a>
+        <a href="#conditions">Кредит и маткапитал</a>
+        <a href="#quality">Наши работы</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+      <div class="footer__right">
+        <a href="tel:+73832137719" class="footer__phone">+7 (383) 213-77-19</a>
+        <span>© 2026 Студия Домов · Новосибирск</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Земле-Строй — строительство домов, коттеджей и бань в Кемерово, Новокузнецке и Новосибирске</title>
+  <meta name="description" content="Строительство домов, коттеджей и бань из бруса, по каркасной технологии, из клееного бруса и газобетона. 137 проектов, сроки от 10 до 25 дней, гарантия 12 месяцев, ипотечный брокер.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="Земле-Строй — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M3 11.5L12 4L21 11.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5.5 10V20H18.5V10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 20V14H14V20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="logo__text">
+          <span class="logo__title">ЗЕМЛЕ-СТРОЙ</span>
+          <span class="logo__sub">высокое качество выполнения работ</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#tech" class="nav__link">Технологии</a>
+        <a href="#about" class="nav__link">Преимущества</a>
+        <a href="#gallery" class="nav__link">Объекты</a>
+        <a href="#mortgage" class="nav__link">Ипотека</a>
+        <a href="#contacts" class="nav__link">Офисы</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+79069770622" class="header__phone">
+          <span class="header__phone-num">+7 (906) 977-06-22</span>
+          <span class="header__phone-note">Пн–Сб 10:00–19:00 · 3 офиса</span>
+        </a>
+        <a href="#request" class="btn btn--primary btn--sm">Оставить заявку</a>
+      </div>
+
+      <div class="mobile-controls">
+        <a href="tel:+79069770622" class="icon-btn icon-btn--accent" aria-label="Позвонить">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button id="burgerBtn" class="icon-btn" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileMenu" class="mobile-menu" aria-label="Мобильное меню">
+    <a href="#tech" class="mobile-menu__link">Технологии строительства</a>
+    <a href="#about" class="mobile-menu__link">Преимущества и работы</a>
+    <a href="#gallery" class="mobile-menu__link">Построенные объекты</a>
+    <a href="#mortgage" class="mobile-menu__link">Ипотечный брокер</a>
+    <a href="#contacts" class="mobile-menu__link">Офисы и контакты</a>
+    <div class="mobile-menu__phones">
+      <a href="tel:+79069770622">Кемерово: +7-906-977-06-22</a>
+      <a href="tel:+79236291161">Новокузнецк: +7-923-629-11-61</a>
+      <a href="tel:+79069273371">Новосибирск: +7-906-927-33-71</a>
+    </div>
+    <a href="#request" class="btn btn--primary">Запросить смету</a>
+  </div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section id="hero" class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__badge">
+            <span class="hero__badge-dot"></span>
+            Кемерово · Новокузнецк · Новосибирск
+          </div>
+          <h1 class="hero__title">
+            Строительство домов, коттеджей и бань <span class="accent">от 10 до 25 дней</span>
+          </h1>
+          <p class="hero__subtitle">
+            137 готовых проектов из бруса, каркаса, клееного бруса и газобетона. Строим на участке даже без электричества, охраны и водопровода — с гарантией 12 месяцев и собственным ипотечным брокером.
+          </p>
+          <div class="hero__cta">
+            <a href="#request" class="btn btn--primary">
+              <span>Запросить расчёт сметы</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#gallery" class="btn btn--secondary">Построенные объекты</a>
+          </div>
+          <div class="hero__metrics">
+            <div class="metric">
+              <span class="metric__val">137</span>
+              <span class="metric__lbl">проектов домов и бань</span>
+            </div>
+            <div class="metric">
+              <span class="metric__val">10–25 дней</span>
+              <span class="metric__lbl">сроки строительства</span>
+            </div>
+            <div class="metric">
+              <span class="metric__val">3 офиса</span>
+              <span class="metric__lbl">Кузбасс, НСО и Алтай</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__photo-wrap">
+            <img src="img/hero_cottage.jpg" alt="Загородный дом из бруса с террасой — 137 проектов Земле-Строй" class="hero__photo">
+            <div class="hero__photo-caption">
+              <span>137 типовых проектов домов и бань</span>
+              <span class="hero__photo-tag">Гарантия 12 мес.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECHNOLOGIES ================= -->
+    <section id="tech" class="section section--surface">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Направления строительства</span>
+          <h2 class="section__title">4 проверенные технологии для сибирского климата</h2>
+          <p class="section__desc">
+            Строим дома, коттеджи и бани по 137 типовым проектам с адаптацией под ваш участок и бюджет.
+          </p>
+        </div>
+
+        <div class="tech-grid">
+          <article class="tech-card">
+            <div class="tech-card__img-wrap">
+              <img src="img/tech_brus.jpg" alt="Строительство домов и бань из бруса" class="tech-card__img">
+            </div>
+            <div class="tech-card__body">
+              <h3 class="tech-card__title">Из бруса</h3>
+              <p class="tech-card__text">Дома, коттеджи и бани из натурального бруса. Классическое тёплое решение со сроком возведения 10–25 дней.</p>
+              <a href="#request" class="btn btn--secondary btn--sm" data-pick-material="Из бруса">Запросить смету</a>
+            </div>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card__img-wrap">
+              <img src="img/tech_karkas.jpg" alt="Каркасные дома и бани" class="tech-card__img">
+            </div>
+            <div class="tech-card__body">
+              <h3 class="tech-card__title">Каркасная технология</h3>
+              <p class="tech-card__text">Дома, коттеджи и бани в комплектации «Силовой Каркас» — 137 проектов без долгой усадки.</p>
+              <a href="#request" class="btn btn--secondary btn--sm" data-pick-material="Каркасная технология">Запросить смету</a>
+            </div>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card__img-wrap">
+              <img src="img/tech_kleeniy.jpg" alt="Дома из клееного бруса" class="tech-card__img">
+            </div>
+            <div class="tech-card__body">
+              <h3 class="tech-card__title">Из клееного бруса</h3>
+              <p class="tech-card__text">Ровная геометрия стен, аккуратный внешний вид фасада и высокая стабильность конструкции.</p>
+              <a href="#request" class="btn btn--secondary btn--sm" data-pick-material="Из клееного бруса">Запросить смету</a>
+            </div>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card__img-wrap">
+              <img src="img/tech_gazobeton.jpg" alt="Строительство домов из газобетона" class="tech-card__img">
+            </div>
+            <div class="tech-card__body">
+              <h3 class="tech-card__title">Из газобетона</h3>
+              <p class="tech-card__text">Капитальные каменные дома, коттеджи и бани для постоянного круглогодичного проживания.</p>
+              <a href="#request" class="btn btn--secondary btn--sm" data-pick-material="Из газобетона">Запросить смету</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ADVANTAGES & FULL CYCLE ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Почему выбирают Земле-Строй</span>
+          <h2 class="section__title">Строим под ключ на вашем участке без лишних хлопот</h2>
+          <p class="section__desc">
+            Берём на себя все этапы — от фундамента и коробки до печей, коммуникаций, отделки и кадастровых работ.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="feature-card__title">Без света и воды на участке</h3>
+            <p class="feature-card__text">Выполняем строительные работы на полностью автономном участке — без электричества, охраны и водопровода.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="feature-card__title">Сроки от 10 до 25 дней</h3>
+            <p class="feature-card__text">Отработанная технология сборки и 137 готовых проектов позволяют возводить дома и бани в сжатые сроки.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7l8-4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="feature-card__title">Гарантия 12 месяцев</h3>
+            <p class="feature-card__text">Официальный договор, гарантия на строение 12 месяцев и последующее сервисное обслуживание объектов.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3 class="feature-card__title">3 региона работы</h3>
+            <p class="feature-card__text">Собственные офисы в Кемерово, Новокузнецке и Новосибирске. Строим по Кузбассу, НСО и Алтайскому краю.</p>
+          </div>
+        </div>
+
+        <div class="works-strip">
+          <h3 class="works-strip__title">Выполняем полный комплекс строительных и отделочных работ:</h3>
+          <div class="works-tags">
+            <span class="work-tag">Фундамент</span>
+            <span class="work-tag">Кровли и фронтоны</span>
+            <span class="work-tag">Остекление и двери</span>
+            <span class="work-tag">Наружная и внутренняя отделка</span>
+            <span class="work-tag">Печи и лестницы</span>
+            <span class="work-tag">Электромонтажные работы</span>
+            <span class="work-tag">Канализация и вентиляция</span>
+            <span class="work-tag">Водостоки и снегозадержатели</span>
+            <span class="work-tag">Пристройки и террасы</span>
+            <span class="work-tag">Достройка и реконструкция</span>
+            <span class="work-tag">Беседки, гаражи и заборы</span>
+            <span class="work-tag">Отмостка и тротуарная плитка</span>
+            <span class="work-tag">Кадастровые работы</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section id="gallery" class="section section--surface">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Портфолио компании</span>
+          <h2 class="section__title">Реальные построенные дома и бани</h2>
+          <p class="section__desc">
+            Фотографии объектов, возведённых бригадами «Земле-Строй» в Кемеровской и Новосибирской областях.
+          </p>
+        </div>
+
+        <div class="gallery-grid gallery-grid--2x2">
+          <figure class="gallery-card">
+            <img src="img/gal_mansarda.jpg" alt="Дом из бруса с мансардой — объект Земле-Строй" class="gallery-img--mid">
+            <figcaption class="gallery-card__cap">Дом из бруса с мансардой и металлочерепицей</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="img/gal_aframe.jpg" alt="Дом-шалаш A-frame из бруса" class="gallery-img--mid">
+            <figcaption class="gallery-card__cap">Дом A-frame с металлочерепицей</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="img/hero_real_clean.jpg" alt="Дом из бруса с террасой на сваях — объект Земле-Строй" class="gallery-img--low">
+            <figcaption class="gallery-card__cap">Дом из бруса с террасой на сваях</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="img/gal_interior.jpg" alt="Внутренняя отделка деревом и установка банной печи" class="gallery-img--top">
+            <figcaption class="gallery-card__cap">Внутренняя отделка и установка печи в бане</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MORTGAGE BROKER ================= -->
+    <section id="mortgage" class="section">
+      <div class="container">
+        <div class="mortgage-box">
+          <div>
+            <span class="section__eyebrow">Финансовые решения</span>
+            <h2 class="mortgage-box__title">Собственный ипотечный брокер — поможем одобрить финансирование</h2>
+            <p class="mortgage-box__text">
+              Подбираем оптимальную программу строительства в ипотеку или кредит, сопровождаем сделки с материнским капиталом и помогаем со страхованием имущества.
+            </p>
+            <a href="#request" class="btn btn--primary" data-pick-mortgage="true">Подобрать ипотеку и смету</a>
+          </div>
+          <div class="mortgage-pills">
+            <div class="mortgage-pill">
+              <div class="mortgage-pill__title">Ипотека на ИЖС</div>
+              <div class="mortgage-pill__sub">Помощь в подаче документов и одобрении банков</div>
+            </div>
+            <div class="mortgage-pill">
+              <div class="mortgage-pill__title">Материнский капитал</div>
+              <div class="mortgage-pill__sub">Официальное использование сертификата на стройку</div>
+            </div>
+            <div class="mortgage-pill">
+              <div class="mortgage-pill__title">Кредитование</div>
+              <div class="mortgage-pill__sub">Доступные программы для бань, пристроек и отделки</div>
+            </div>
+            <div class="mortgage-pill">
+              <div class="mortgage-pill__title">Страхование имущества</div>
+              <div class="mortgage-pill__sub">Защита готового дома или бани сразу после сдачи</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REQUEST FORM ================= -->
+    <section id="request" class="section section--dark">
+      <div class="container request-layout">
+        <div>
+          <span class="section__eyebrow">Заявка на расчёт</span>
+          <h2 class="section__title">Получите смету и подборку из 137 проектов</h2>
+          <p class="section__desc">
+            Оставьте контакты — специалист ближайшего офиса «Земле-Строй» свяжется с вами, подскажет по срокам и подготовит расчёт с учётом ипотеки или материнского капитала.
+          </p>
+          <ul class="request-perks">
+            <li>Подбор проекта под ваш участок и бюджет</li>
+            <li>Консультация ипотечного брокера и расчёт по маткапиталу</li>
+            <li>Строительство даже без электричества и воды на участке</li>
+            <li>Официальный договор и гарантия 12 месяцев</li>
+          </ul>
+        </div>
+
+        <div class="request-box">
+          <form id="leadForm" novalidate>
+            <div class="quiz-form-grid">
+              <div class="field">
+                <label class="field__label" for="reqCity">Регион строительства</label>
+                <select id="reqCity" name="city" class="field__input">
+                  <option value="Кемерово">Кемерово и Кемеровская область</option>
+                  <option value="Новокузнецк">Новокузнецк и юг Кузбасса</option>
+                  <option value="Новосибирск">Новосибирск и НСО</option>
+                  <option value="Алтайский край">Алтайский край</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field__label" for="reqTech">Технология</label>
+                <select id="reqTech" name="tech" class="field__input">
+                  <option value="Из бруса">Из бруса</option>
+                  <option value="Каркасная технология">Каркасная технология</option>
+                  <option value="Из клееного бруса">Из клееного бруса</option>
+                  <option value="Из газобетона">Из газобетона</option>
+                  <option value="Ещё не определился">Ещё не определился</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field__label" for="reqName">Ваше имя</label>
+                <input id="reqName" name="name" type="text" class="field__input" placeholder="Например, Алексей">
+              </div>
+              <div class="field">
+                <label class="field__label" for="reqPhone">Телефон для связи *</label>
+                <input id="reqPhone" name="phone" type="tel" class="field__input" placeholder="+7 (___) ___-__-__" required>
+              </div>
+              <div class="field field--full">
+                <label class="checkbox-row">
+                  <input id="reqMortgage" name="mortgage" type="checkbox" checked>
+                  <span>Нужен расчёт ипотеки / материнского капитала от ипотечного брокера</span>
+                </label>
+              </div>
+            </div>
+            <div id="leadError" class="quiz-error" role="alert"></div>
+            <button type="submit" class="btn btn--primary" style="width: 100%; margin-top: 8px;">Получить смету и консультацию</button>
+          </form>
+
+          <div id="leadSuccess" class="quiz-success" role="status">
+            <h3>Заявка принята!</h3>
+            <p id="leadSuccessText"></p>
+            <div class="quiz-success__note">Демо-режим: при запуске на вашем домене заявки мгновенно уходят в Telegram или на почту офиса.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTS (3 OFFICES) ================= -->
+    <section id="contacts" class="section section--surface">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Офисы продаж</span>
+          <h2 class="section__title">Приезжайте на консультацию в ближайший офис</h2>
+          <p class="section__desc">
+            Все офисы работают с понедельника по субботу с 10:00 до 19:00 (обед 12:00–13:00), воскресенье — выходной.
+          </p>
+        </div>
+
+        <div class="offices-grid">
+          <!-- Kemerovo -->
+          <article class="office-card">
+            <h3 class="office-card__city"><span class="office-card__dot"></span>Кемерово</h3>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Адрес</span>
+              <span>г. Кемерово, ул. Кирова, 14, офис 211</span>
+            </div>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Телефоны</span>
+              <a href="tel:+79069770622" class="office-card__phone">+7-906-977-06-22</a>
+              <a href="tel:+73842240191" class="office-card__phone">8 (3842) 24-01-91</a>
+            </div>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Эл. почта</span>
+              <a href="mailto:info.zemlestroi@yandex.ru" class="office-card__mail">info.zemlestroi@yandex.ru</a>
+            </div>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Режим работы</span>
+              <span>Пн–Сб: 10:00–19:00 (обед 12:00–13:00), Вс: вых.</span>
+            </div>
+          </article>
+
+          <!-- Novokuznetsk -->
+          <article class="office-card">
+            <h3 class="office-card__city"><span class="office-card__dot"></span>Новокузнецк</h3>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Адрес</span>
+              <span>г. Новокузнецк, ул. Орджоникидзе, 18, офис 211</span>
+            </div>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Телефоны</span>
+              <a href="tel:+79236291161" class="office-card__phone">+7-923-629-11-61</a>
+              <a href="tel:+73843910591" class="office-card__phone">8 (3843) 91-05-91</a>
+            </div>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Эл. почта</span>
+              <a href="mailto:vorojishew@yandex.ru" class="office-card__mail">vorojishew@yandex.ru</a>
+            </div>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Режим работы</span>
+              <span>Пн–Сб: 10:00–19:00 (обед 12:00–13:00), Вс: вых.</span>
+            </div>
+          </article>
+
+          <!-- Novosibirsk -->
+          <article class="office-card">
+            <h3 class="office-card__city"><span class="office-card__dot"></span>Новосибирск</h3>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Адрес</span>
+              <span>г. Новосибирск, ул. Кривощековская, 1, офис 130</span>
+            </div>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Телефоны</span>
+              <a href="tel:+79069273371" class="office-card__phone">+7-906-927-33-71</a>
+              <a href="tel:+73832636241" class="office-card__phone">8 (383) 263-62-41</a>
+            </div>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Эл. почта</span>
+              <a href="mailto:nsk.zemlestroi@yandex.ru" class="office-card__mail">nsk.zemlestroi@yandex.ru</a>
+            </div>
+            <div class="office-card__row">
+              <span class="office-card__lbl">Режим работы</span>
+              <span>Пн–Сб: 10:00–19:00 (обед 12:00–13:00), Вс: вых.</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="contacts-social">
+          <div class="contacts-social__info">
+            <strong>Видеообзоры построенных домов и свежие объекты</strong> — в официальных каналах «Земле-Строй»:
+          </div>
+          <div class="contacts-social__btns">
+            <a href="https://m.vk.com/zemle_stroi" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">ВКонтакте</a>
+            <a href="https://vk.com/video/@zemle_stroi" target="_blank" rel="noopener noreferrer" class="btn btn--dark btn--sm">VK Видео</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <span class="footer__brand">Земле-Строй</span> — строительство домов, коттеджей и бань · Кемерово, Новокузнецк, Новосибирск
+      </div>
+      <div class="footer__nav">
+        <a href="#tech">Технологии</a>
+        <a href="#gallery">Объекты</a>
+        <a href="#mortgage">Ипотека</a>
+        <a href="#request">Заявка</a>
+        <a href="#contacts">Офисы</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
