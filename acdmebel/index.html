@@ -3,176 +3,252 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>АСД — Стильные кухни на заказ в Кемерово</title>
-  <meta name="description" content="ООО «Мебельная компания АСД» — кухни на заказ в Кемерово от собственного производства. Бесплатный замер и дизайн-проект, срок изготовления до 30 дней, гарантия от 3 лет, рассрочка до 6 месяцев.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238C2D2E'/%3E%3Crect x='14' y='16' width='16' height='32' rx='2' fill='none' stroke='%23F8F6F2' stroke-width='3.5'/%3E%3Crect x='34' y='16' width='16' height='14' rx='2' fill='none' stroke='%23F8F6F2' stroke-width='3.5'/%3E%3Crect x='34' y='34' width='16' height='14' rx='2' fill='none' stroke='%23F8F6F2' stroke-width='3.5'/%3E%3Ccircle cx='25' cy='32' r='1.8' fill='%23F8F6F2'/%3E%3Ccircle cx='39' cy='23' r='1.8' fill='%23F8F6F2'/%3E%3Ccircle cx='39' cy='41' r='1.8' fill='%23F8F6F2'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>Стильные кухни на заказ в Кемерово — Мебельная компания АСД</title>
+  <meta name="description" content="ООО «Мебельная компания АСД», г. Кемерово, ул. Джамбула, 12А. Более 12 лет делаем кухни на заказ на собственном производстве. Бесплатный замер и дизайн-проект, срок до 30 дней, гарантия от 3 лет.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238F1F24'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='22' fill='%23FFFFFF'%3E%D0%90%D0%A1%D0%94%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="#hero" aria-label="АСД — кухни на заказ в Кемерово">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" fill="none">
-            <path d="M9 24.5L16 7L23 24.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M11.8 18.8H20.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-          </svg>
-        </span>
-        <span class="brand-text">
-          <strong class="brand-name">АСД</strong>
-          <span class="brand-sub">Кухни на&nbsp;заказ · Кемерово</span>
+      <a class="brand" href="#top" aria-label="Мебельная компания АСД">
+        <span class="brand-mark">АСД</span>
+        <span class="brand-meta">
+          <span class="brand-title">ООО «Мебельная компания АСД»</span>
+          <span class="brand-addr">г. Кемерово, ул. Джамбула, 12А</span>
         </span>
       </a>
 
-      <nav class="main-nav" id="mainNav" aria-label="Основная навигация">
-        <a href="#catalog">Стили</a>
-        <a href="#projects">Проекты</a>
-        <a href="#quality">Качество</a>
-        <a href="#steps">Этапы</a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Кухни</a>
+        <a href="#team">Команда</a>
+        <a href="#hardware">Фурнитура</a>
+        <a href="#promo">Акция</a>
         <a href="#reviews">Отзывы</a>
-        <a href="#request">Контакты</a>
       </nav>
 
-      <div class="header-actions">
-        <a class="header-phone" href="tel:+79234855286">8 (923) 485-52-86</a>
-        <a class="btn btn-primary btn-sm" href="#request">Замер бесплатно</a>
-        <button class="nav-toggle" id="navToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">
-          <span></span>
-          <span></span>
-        </button>
+      <div class="header-contacts">
+        <div class="header-phones">
+          <a href="tel:+79234855286">8 (923) 485-52-86</a>
+          <a href="tel:+73842446640" class="phone-secondary">8 (3842) 44-66-40</a>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm js-pick" data-interest="Заказать обратный звонок">Заказать звонок</button>
+      </div>
+
+      <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#catalog">Кухни</a>
+        <a href="#team">Команда</a>
+        <a href="#hardware">Фурнитура</a>
+        <a href="#promo">Акция</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#request">Контакты и заявка</a>
+        <div class="mobile-menu-phones">
+          <a href="tel:+79234855286">8 (923) 485-52-86</a>
+          <a href="tel:+73842446640">8 (3842) 44-66-40</a>
+        </div>
       </div>
     </div>
   </header>
 
   <main>
+
     <!-- HERO -->
-    <section class="hero" id="hero">
-      <div class="container hero-grid">
+    <section id="hero" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="img/hero.jpg" alt="Светлая угловая кухня на заказ от компании АСД в Кемерово">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
         <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Кемерово · ул.&nbsp;Джамбула,&nbsp;12А · 2ГИС&nbsp;5,0</span>
+          <div class="hero-eyebrow">
+            <span>Собственное производство</span>
+            <span class="dot">·</span>
+            <span>Более 12 лет в Кемерово</span>
           </div>
-          <h1 class="hero-title">Стильные кухни на&nbsp;заказ в&nbsp;Кемерово</h1>
-          <p class="hero-lead">
-            Собственное производство без&nbsp;шаблонов: стиль, цвет, материал и&nbsp;наполнение выбираете вы.
-            Бесплатный замер и&nbsp;дизайн-проект, изготовление до&nbsp;30&nbsp;дней, гарантия от&nbsp;3&nbsp;лет и&nbsp;рассрочка до&nbsp;6&nbsp;месяцев без&nbsp;процентов.
-          </p>
+          <h1>Стильные кухни<br>на&nbsp;заказ в&nbsp;Кемерово</h1>
+          <p class="hero-lead">Создаём гарнитуры без&nbsp;готовых шаблонов&nbsp;— под&nbsp;Вашу планировку, стиль и&nbsp;бюджет. Выезд замерщика и&nbsp;дизайн-проект бесплатно.</p>
 
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#request">Записаться на&nbsp;замер</a>
-            <a class="btn btn-ghost" href="#projects">Смотреть проекты</a>
-          </div>
+          <ul class="hero-chips" aria-label="Возможности производства">
+            <li>Любой бюджет</li>
+            <li>Любые размеры</li>
+            <li>Любая сложность</li>
+            <li>Любое наполнение</li>
+          </ul>
 
-          <div class="hero-metrics" aria-label="Ключевые условия компании АСД">
-            <div class="metric">
-              <strong>&gt; 12 лет</strong>
-              <span>делаем кухни на&nbsp;заказ</span>
-            </div>
-            <div class="metric">
-              <strong>до 30 дней</strong>
-              <span>срок изготовления</span>
-            </div>
-            <div class="metric">
-              <strong>от 3 лет</strong>
-              <span>гарантия на&nbsp;гарнитур</span>
-            </div>
+          <div class="hero-trust">
+            <a class="trust-badge" href="https://2gis.ru/kemerovo/firm/704215723366662" target="_blank" rel="noopener">
+              <span class="trust-star" aria-hidden="true">★</span>
+              <strong>5,0</strong>
+              <span>в&nbsp;2ГИС · 33&nbsp;оценки</span>
+            </a>
+            <a class="hero-tel-link" href="tel:+79234855286">8 (923) 485-52-86</a>
           </div>
         </div>
 
-        <div class="hero-visual">
-          <figure class="hero-frame">
-            <img src="img/hero.jpg" alt="Современная прямая кухня от мебельной компании АСД в Кемерово со светлыми верхними фасадами, матовым низом и встроенной техникой" width="1600" height="1200">
-            <figcaption class="hero-caption">
-              <span class="caption-label">Реальный проект АСД</span>
-              <strong>Прямой гарнитур со&nbsp;столешницей из&nbsp;камня и&nbsp;колонной под&nbsp;технику</strong>
-            </figcaption>
-          </figure>
+        <div class="hero-card" aria-label="Быстрая заявка на бесплатный замер">
+          <h2 class="hero-card-title">Бесплатный замер<br>и&nbsp;дизайн-проект</h2>
+          <p class="hero-card-sub">Оставьте номер&nbsp;— перезвоним и&nbsp;договоримся об&nbsp;удобном времени выезда.</p>
+
+          <form class="lead-form js-form" data-form-name="Заявка из первого экрана" novalidate>
+            <input type="hidden" name="interest" value="Бесплатный замер и дизайн-проект кухни">
+            <label class="sr-only" for="heroPhone">Телефон</label>
+            <input id="heroPhone" class="input js-phone" type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+            <button type="submit" class="btn btn-primary btn-block">Оформить заявку</button>
+            <label class="consent">
+              <input type="checkbox" class="js-consent" checked required>
+              <span>Согласен(а) с&nbsp;<button type="button" class="link-inline js-open-policy">Политикой конфиденциальности</button>. Данные используются только для&nbsp;обратной связи.</span>
+            </label>
+            <div class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
         </div>
       </div>
     </section>
 
-    <!-- CATALOG / STYLES -->
-    <section class="section" id="catalog">
+    <!-- 3 ПРЕИМУЩЕСТВА -->
+    <section id="advantages" class="advantages" aria-label="Главные преимущества">
+      <div class="container advantages-grid">
+        <div class="adv-item">
+          <div class="adv-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div>
+            <h3>Гарантия от&nbsp;3&nbsp;лет</h3>
+            <p>И&nbsp;беспроцентная рассрочка до&nbsp;6&nbsp;месяцев.</p>
+          </div>
+        </div>
+
+        <div class="adv-item">
+          <div class="adv-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05"/><path d="M12 22.08V12"/></svg>
+          </div>
+          <div>
+            <h3>Замер и&nbsp;проект бесплатно</h3>
+            <p>Выезд замерщика в&nbsp;черте города и&nbsp;дизайн-проект бесплатно.</p>
+          </div>
+        </div>
+
+        <div class="adv-item">
+          <div class="adv-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
+          </div>
+          <div>
+            <h3>Срок не&nbsp;более 30&nbsp;дней</h3>
+            <p>Любой кухонный гарнитур изготовим в&nbsp;срок до&nbsp;30&nbsp;дней.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАТАЛОГ КУХОНЬ (7 ОРИГИНАЛЬНЫХ КАТЕГОРИЙ + 8-Я КАРТОЧКА ПЕРЕХОДА) -->
+    <section id="catalog" class="section catalog">
       <div class="container">
         <div class="section-head">
-          <div>
-            <p class="section-kicker">Любой стиль, размер и&nbsp;бюджет</p>
-            <h2 class="section-title">Какую кухню вы&nbsp;получите</h2>
-          </div>
-          <p class="section-note">
-            Никаких готовых шаблонов. Проектируем маленькие и&nbsp;большие гарнитуры под&nbsp;точную геометрию вашей квартиры.
-          </p>
+          <span class="section-kicker">Индивидуальные проекты</span>
+          <h2>Какую кухню Вы&nbsp;получите?<br><span class="text-accent">Абсолютно любую, какую захотите!</span></h2>
+          <p class="section-lead">Нет готовых шаблонов! Стиль, материал, цвет и&nbsp;наполнение гарнитура выбираете Вы.</p>
         </div>
 
-        <div class="styles-grid">
-          <article class="card style-card">
-            <div class="card-media">
-              <img src="img/style-modern.jpg" alt="Кухня в стиле Модэрн с фасадами МДФ от компании АСД" width="960" height="640">
+        <ul class="variety-strip" aria-label="Форматы кухонь">
+          <li>большую и&nbsp;удобную</li>
+          <li>маленькую и&nbsp;уютную</li>
+          <li>эксклюзивную и&nbsp;роскошную</li>
+          <li>недорогую и&nbsp;надёжную</li>
+        </ul>
+
+        <div class="catalog-grid">
+          <article class="kitchen-card">
+            <div class="kitchen-photo">
+              <img src="img/kyx-modern.jpg" alt="Кухня в стиле Модэрн с фасадами МДФ">
             </div>
-            <div class="card-body">
-              <span class="card-tag">Современный стиль</span>
-              <h3 class="card-title">«Модэрн» с&nbsp;фасадами МДФ</h3>
-              <p class="card-desc">
-                Лаконичные прямые линии, матовые и&nbsp;глянцевые поверхности. Возможна комплектация столешницей из&nbsp;искусственного камня.
-              </p>
-              <div class="card-foot">
-                <span class="card-meta">Расчёт по&nbsp;замерам</span>
-                <button class="btn btn-outline js-pick" type="button" data-service="Кухня «Модэрн» с фасадами МДФ">Выбрать стиль</button>
-              </div>
+            <div class="kitchen-body">
+              <h3>«Модэрн»</h3>
+              <p>с&nbsp;фасадами МДФ</p>
+              <button type="button" class="btn btn-outline btn-sm js-pick" data-interest="Кухня «Модэрн» с фасадами МДФ">Рассчитать проект</button>
             </div>
           </article>
 
-          <article class="card style-card">
-            <div class="card-media">
-              <img src="img/style-classic-mdf.jpg" alt="Кухня в стиле Классика с фасадами МДФ и радиусными модулями" width="960" height="640">
+          <article class="kitchen-card">
+            <div class="kitchen-photo">
+              <img src="img/kyx-classic-mdf.jpg" alt="Кухня в стиле Классика с фасадами МДФ">
             </div>
-            <div class="card-body">
-              <span class="card-tag">Классика · МДФ</span>
-              <h3 class="card-title">«Классика» с&nbsp;фасадами МДФ</h3>
-              <p class="card-desc">
-                Спокойная тёплая палитра, удобное зонирование, плавные радиусные модули и&nbsp;наполнение под&nbsp;ваши привычки.
-              </p>
-              <div class="card-foot">
-                <span class="card-meta">Расчёт по&nbsp;замерам</span>
-                <button class="btn btn-outline js-pick" type="button" data-service="Кухня «Классика» с фасадами МДФ">Выбрать стиль</button>
-              </div>
+            <div class="kitchen-body">
+              <h3>«Классика»</h3>
+              <p>с&nbsp;фасадами МДФ</p>
+              <button type="button" class="btn btn-outline btn-sm js-pick" data-interest="Кухня «Классика» с фасадами МДФ">Рассчитать проект</button>
             </div>
           </article>
 
-          <article class="card style-card">
-            <div class="card-media">
-              <img src="img/style-patina.jpg" alt="Светлая угловая кухня с радиусными фасадами от компании АСД" width="1080" height="720">
+          <article class="kitchen-card">
+            <div class="kitchen-photo">
+              <img src="img/kyx-patina.jpg" alt="Кухня в стиле Классика с фасадами МДФ Патина">
             </div>
-            <div class="card-body">
-              <span class="card-tag">Классика · Патина</span>
-              <h3 class="card-title">«Классика» и&nbsp;МДФ&nbsp;Патина</h3>
-              <p class="card-desc">
-                Плавные радиусные фасады и&nbsp;спокойная светлая палитра. Изготовим в&nbsp;МДФ или&nbsp;с&nbsp;патинированием&nbsp;— под&nbsp;столешницу из&nbsp;камня или&nbsp;жидкого гранита.
-              </p>
-              <div class="card-foot">
-                <span class="card-meta">Расчёт по&nbsp;замерам</span>
-                <button class="btn btn-outline js-pick" type="button" data-service="Кухня «Классика» с фасадами МДФ Патина">Выбрать стиль</button>
-              </div>
+            <div class="kitchen-body">
+              <h3>«Классика»</h3>
+              <p>с&nbsp;фасадами МДФ Патина</p>
+              <button type="button" class="btn btn-outline btn-sm js-pick" data-interest="Кухня «Классика» с фасадами МДФ Патина">Рассчитать проект</button>
             </div>
           </article>
 
-          <article class="card style-card">
-            <div class="card-media">
-              <img src="img/style-wood.jpg" alt="Тёплая угловая кухня с древесной фактурой фасадов и каменной столешницей" width="1080" height="720">
+          <article class="kitchen-card">
+            <div class="kitchen-photo">
+              <img src="img/kyx-stone.jpg" alt="Кухня со столешницей из искусственного камня">
             </div>
-            <div class="card-body">
-              <span class="card-tag">Дерево и фактура</span>
-              <h3 class="card-title">Натуральное дерево и&nbsp;древесные декоры</h3>
-              <p class="card-desc">
-                Тёплая текстура натурального массива или&nbsp;практичных фасадов под&nbsp;дерево&nbsp;— с&nbsp;индивидуальным подбором фурнитуры и&nbsp;вытяжки.
-              </p>
-              <div class="card-foot">
-                <span class="card-meta">Расчёт по&nbsp;замерам</span>
-                <button class="btn btn-outline js-pick" type="button" data-service="Кухня «Классика» из натурального дерева">Выбрать стиль</button>
+            <div class="kitchen-body">
+              <h3>Со&nbsp;столешницей</h3>
+              <p>из&nbsp;искусственного камня</p>
+              <button type="button" class="btn btn-outline btn-sm js-pick" data-interest="Кухня со столешницей из искусственного камня">Рассчитать проект</button>
+            </div>
+          </article>
+
+          <article class="kitchen-card">
+            <div class="kitchen-photo">
+              <img src="img/kyx-glass.jpg" alt="Кухня с фартуком из стекла с фотопечатью">
+            </div>
+            <div class="kitchen-body">
+              <h3>С&nbsp;фартуком из&nbsp;стекла</h3>
+              <p>с&nbsp;фотопечатью</p>
+              <button type="button" class="btn btn-outline btn-sm js-pick" data-interest="Кухня с фартуком из стекла с фотопечатью">Рассчитать проект</button>
+            </div>
+          </article>
+
+          <article class="kitchen-card">
+            <div class="kitchen-photo">
+              <img src="img/kyx-wood.jpg" alt="Кухня Классика с фасадом из натурального дерева">
+            </div>
+            <div class="kitchen-body">
+              <h3>«Классика»</h3>
+              <p>с&nbsp;фасадом из&nbsp;натурального дерева</p>
+              <button type="button" class="btn btn-outline btn-sm js-pick" data-interest="Кухня «Классика» с фасадом из натурального дерева">Рассчитать проект</button>
+            </div>
+          </article>
+
+          <article class="kitchen-card">
+            <div class="kitchen-photo">
+              <img src="img/kyx-granite.jpg" alt="Кухня со столешницей из жидкого гранита">
+            </div>
+            <div class="kitchen-body">
+              <h3>Со&nbsp;столешницей</h3>
+              <p>из&nbsp;жидкого гранита</p>
+              <button type="button" class="btn btn-outline btn-sm js-pick" data-interest="Кухня со столешницей из жидкого гранита">Рассчитать проект</button>
+            </div>
+          </article>
+
+          <article class="kitchen-card kitchen-card-more">
+            <div class="more-inner">
+              <span class="more-count">194 фото</span>
+              <h3>Посмотреть другие работы</h3>
+              <p>Реальные кухни, установленные нашей командой в&nbsp;Кемерово.</p>
+              <div class="more-links">
+                <a class="btn btn-light btn-sm" href="https://acdmebel.ru/nashi-raboty" target="_blank" rel="noopener">acdmebel.ru</a>
+                <a class="more-vk" href="https://vk.ru/acdmebel42" target="_blank" rel="noopener">Смотреть ВКонтакте&nbsp;→</a>
               </div>
             </div>
           </article>
@@ -180,342 +256,372 @@
       </div>
     </section>
 
-    <!-- REALIZED PROJECTS -->
-    <section class="section section-tinted" id="projects">
+    <!-- КОМАНДА (НАСТОЯЩИЕ МАСТЕРА АСД) -->
+    <section id="team" class="section team">
       <div class="container">
         <div class="section-head">
-          <div>
-            <p class="section-kicker">Портфолио АСД</p>
-            <h2 class="section-title">Реализованные проекты в&nbsp;Кемерово</h2>
-          </div>
-          <p class="section-note">
-            Фотографии установленных гарнитуров с&nbsp;реальных объектов. Больше примеров&nbsp;— на&nbsp;<a class="inline-link" href="https://acdmebel.ru/nashi-raboty" target="_blank" rel="noopener">acdmebel.ru</a> и&nbsp;в&nbsp;2ГИС (194&nbsp;фото).
-          </p>
+          <span class="section-kicker">Наша команда и&nbsp;производство</span>
+          <h2>Уже более 12&nbsp;лет мы&nbsp;делаем кухни для&nbsp;Вас!<br><span class="text-accent">И&nbsp;делаем это хорошо!</span></h2>
         </div>
 
-        <div class="projects-grid">
-          <article class="card project-card">
-            <div class="card-media">
-              <img src="img/project-island.jpg" alt="Просторная кухня с островом и высокими пеналами, изготовленная компанией АСД" width="960" height="640">
+        <div class="masters-list">
+          <article class="master-card">
+            <div class="master-photo">
+              <img src="img/master-1.jpg" alt="Дизайнер-замерщик Мебельной компании АСД">
             </div>
-            <div class="card-body">
-              <h3 class="card-title">Большая кухня с&nbsp;островом</h3>
-              <p class="card-desc">Древесные текстуры нижних модулей, светлый верх, два высоких пенала и&nbsp;рабочий остров с&nbsp;открытыми ячейками.</p>
-              <div class="card-foot">
-                <span class="card-meta">Индивидуальная планировка</span>
-                <button class="btn-link js-pick" type="button" data-service="Кухня с островом (похожий проект)">Хочу похожую →</button>
-              </div>
+            <div class="master-body">
+              <span class="master-step">01 · Замер и&nbsp;проект</span>
+              <h3>Дизайнер ведёт проект от&nbsp;замера до&nbsp;установки</h3>
+              <p>С&nbsp;нами Вы&nbsp;получаете услуги дизайнера и&nbsp;контроль качества на&nbsp;всех этапах работы. Проектом занимается тот человек, который проведёт первичные измерения.</p>
+              <p>Это исключает проблему «испорченного телефона» и&nbsp;упрощает для&nbsp;Вас взаимодействие с&nbsp;нами. Мы&nbsp;предложим Вам несколько вариантов проекта&nbsp;— и&nbsp;всё это абсолютно бесплатно!</p>
             </div>
           </article>
 
-          <article class="card project-card">
-            <div class="card-media">
-              <img src="img/project-white.jpg" alt="Бордово-кремовая угловая кухня с высоким пеналом от компании АСД" width="1080" height="720">
+          <article class="master-card master-card-reverse">
+            <div class="master-photo">
+              <img src="img/master-2.jpg" alt="Мастер производства АСД у высокоточного станка">
             </div>
-            <div class="card-body">
-              <h3 class="card-title">Бордово-кремовая угловая кухня</h3>
-              <p class="card-desc">Глянцевые фасады глубокого винного оттенка, светлый верх, высокий пенал и&nbsp;вместительные ящики.</p>
-              <div class="card-foot">
-                <span class="card-meta">Индивидуальный цвет</span>
-                <button class="btn-link js-pick" type="button" data-service="Бордово-кремовая угловая кухня (похожий проект)">Хочу похожую →</button>
-              </div>
+            <div class="master-body">
+              <span class="master-step">02 · Собственный цех</span>
+              <h3>Своё производство и&nbsp;итальянское оборудование</h3>
+              <p>У&nbsp;нас собственное производство, собственные станки и&nbsp;инструменты. Это позволяет нам делать кухни любой сложности в&nbsp;максимально короткие сроки!</p>
+              <p>Будьте уверены: Ваша кухня будет изготовлена опытными мастерами на&nbsp;высокоточном итальянском оборудовании.</p>
             </div>
           </article>
 
-          <article class="card project-card">
-            <div class="card-media">
-              <img src="img/project-warm.jpg" alt="Современная прямая кухня в графитовом глянце с высокой колонной под технику" width="1080" height="720">
+          <article class="master-card">
+            <div class="master-photo">
+              <img src="img/master-3.jpg" alt="Сборщик АСД с профессиональным фрезером FESTOOL">
             </div>
-            <div class="card-body">
-              <h3 class="card-title">Графитовый глянец с&nbsp;пеналом</h3>
-              <p class="card-desc">Прямой гарнитур с&nbsp;колонной под&nbsp;духовой шкаф и&nbsp;микроволновую печь, серая каменная столешница и&nbsp;фартук в&nbsp;тон.</p>
-              <div class="card-foot">
-                <span class="card-meta">Встроенная техника</span>
-                <button class="btn-link js-pick" type="button" data-service="Кухня в графитовом глянце с пеналом (похожий проект)">Хочу похожую →</button>
-              </div>
+            <div class="master-body">
+              <span class="master-step">03 · Точный монтаж</span>
+              <h3>Профессиональный инструмент BOSCH и&nbsp;FESTOOL</h3>
+              <p>На&nbsp;установках мы&nbsp;используем только профессиональный высокотехнологичный инструмент <strong>BOSCH</strong> и&nbsp;<strong>FESTOOL</strong>, что позволяет произвести сборку быстро, качественно и&nbsp;без&nbsp;лишней пыли.</p>
             </div>
           </article>
 
-          <article class="card project-card">
-            <div class="card-media">
-              <img src="img/project-glass.jpg" alt="Контрастная чёрно-белая кухня с фартуком из стекла с фотопечатью" width="960" height="640">
+          <article class="master-card master-card-reverse">
+            <div class="master-photo">
+              <img src="img/master-4.jpg" alt="Монтажник АСД устанавливает кухонную мойку">
             </div>
-            <div class="card-body">
-              <h3 class="card-title">Фартук из&nbsp;стекла с&nbsp;фотопечатью</h3>
-              <p class="card-desc">Чёрно-белый гарнитур с&nbsp;гладким стеклянным фартуком, простой в&nbsp;уходе и&nbsp;выразительный по&nbsp;графике.</p>
-              <div class="card-foot">
-                <span class="card-meta">Закалённое стекло</span>
-                <button class="btn-link js-pick" type="button" data-service="Кухня со стеклянным фартуком с фотопечатью">Хочу похожую →</button>
-              </div>
+            <div class="master-body">
+              <span class="master-step">04 · Под ключ и&nbsp;чистота</span>
+              <h3>Бесплатная доставка, сборка и&nbsp;уборка после работ</h3>
+              <p>В&nbsp;назначенный Вами день, в&nbsp;указанное время опрятные и&nbsp;вежливые сборщики бесплатно доставят, поднимут на&nbsp;этаж и&nbsp;произведут сборку кухни «под&nbsp;ключ» в&nbsp;Вашем помещении.</p>
+              <p>Приятное дополнение: проведём уборку после всех работ. Вам останется лишь начать пользоваться Вашей новой кухней!</p>
             </div>
           </article>
+        </div>
+
+        <div class="questions-bar">
+          <div class="questions-text">
+            <strong>Появились вопросы?</strong>
+            <span>Задайте их&nbsp;по&nbsp;телефонам:</span>
+          </div>
+          <div class="questions-phones">
+            <a href="tel:+79234855286">8 (923) 485-52-86</a>
+            <a href="tel:+73842446640">8 (3842) 44-66-40</a>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm js-pick" data-interest="Консультация по проекту кухни">Узнать подробнее</button>
         </div>
       </div>
     </section>
 
-    <!-- QUALITY & OFFER -->
-    <section class="section" id="quality">
+    <!-- ФУРНИТУРА ПО СЕБЕСТОИМОСТИ -->
+    <section id="hardware" class="section hardware">
       <div class="container">
-        <div class="quality-grid">
-          <div class="quality-media">
-            <figure class="photo-card">
-              <img src="img/hardware-aventos.jpg" alt="Готовая угловая кухня АСД с древесным фартуком, подсветкой и встроенной техникой" width="1080" height="720">
-              <figcaption>Готовый гарнитур АСД: подсветка рабочей зоны, встроенная техника и&nbsp;фурнитура Blum</figcaption>
-            </figure>
-            <div class="production-box">
-              <h3>Собственное производство и&nbsp;чистый монтаж</h3>
-              <p>
-                Изготавливаем гарнитуры на&nbsp;высокоточном итальянском оборудовании. На&nbsp;установке работаем профессиональным инструментом
-                <strong>BOSCH</strong> и&nbsp;<strong>FESTOOL</strong>&nbsp;— аккуратно и&nbsp;без&nbsp;лишней пыли.
-                Бесплатно доставим, поднимем на&nbsp;этаж, соберём «под&nbsp;ключ» и&nbsp;проведём уборку после работ.
-              </p>
-            </div>
-          </div>
-
-          <div class="quality-content">
-            <p class="section-kicker">Принцип компании АСД</p>
-            <h2 class="section-title">Фурнитура и&nbsp;мойки&nbsp;— по&nbsp;себестоимости</h2>
-            <p class="quality-lead">
-              Мы не&nbsp;зарабатываем на&nbsp;комплектующих. Над проектом с&nbsp;первого замера до&nbsp;установки работает один специалист&nbsp;— без&nbsp;«испорченного телефона».
-            </p>
-
-            <ul class="hardware-list">
-              <li>
-                <div>
-                  <strong>Системы выдвижения Blum и&nbsp;Hettich</strong>
-                  <span>Плавный ход, точная регулировка и&nbsp;ресурс на&nbsp;годы ежедневной готовки.</span>
-                </div>
-                <span class="pill">по себестоимости</span>
-              </li>
-              <li>
-                <div>
-                  <strong>Подъёмные механизмы Aventos фирмы Blum</strong>
-                  <span>Удобное открывание верхних шкафов без&nbsp;хлопков и&nbsp;усилия.</span>
-                </div>
-                <span class="pill">по себестоимости</span>
-              </li>
-              <li>
-                <div>
-                  <strong>Выкатные корзины VIBO</strong>
-                  <span>Организация узких секций, бутылочниц и&nbsp;угловых шкафов.</span>
-                </div>
-                <span class="pill">по себестоимости</span>
-              </li>
-              <li>
-                <div>
-                  <strong>Мойки из&nbsp;искусственного камня Granfest и&nbsp;Ewigstein</strong>
-                  <span>Практичные оттенки в&nbsp;тон столешнице и&nbsp;стойкость к&nbsp;повседневным нагрузкам.</span>
-                </div>
-                <span class="pill">по себестоимости</span>
-              </li>
-            </ul>
-          </div>
+        <div class="section-head">
+          <span class="section-kicker">И&nbsp;это ещё не&nbsp;все приятные моменты сотрудничества с&nbsp;нами</span>
+          <h2>С&nbsp;нами качество становится доступнее!</h2>
+          <p class="section-lead">Надёжные комплектующие от&nbsp;мировых брендов&nbsp;— по&nbsp;себестоимости при&nbsp;заказе кухонного гарнитура.</p>
         </div>
 
-        <div class="promo-banner" role="region" aria-label="Спецпредложение на столешницы TRISTONE">
+        <div class="hardware-grid">
+          <article class="hw-card">
+            <div class="hw-photo">
+              <img src="img/hw-vibo.jpg" alt="Выкатные корзины VIBO">
+              <span class="hw-badge">по&nbsp;себестоимости</span>
+            </div>
+            <div class="hw-body">
+              <span class="hw-brand">VIBO</span>
+              <h3>Выкатные корзины VIBO</h3>
+            </div>
+          </article>
+
+          <article class="hw-card">
+            <div class="hw-photo">
+              <img src="img/hw-sink.png" alt="Мойка из искусственного камня GranFest или Ewigstein">
+              <span class="hw-badge">по&nbsp;себестоимости</span>
+            </div>
+            <div class="hw-body">
+              <span class="hw-brand">GranFest · Ewigstein</span>
+              <h3>Мойка из&nbsp;искусственного камня</h3>
+            </div>
+          </article>
+
+          <article class="hw-card">
+            <div class="hw-photo">
+              <img src="img/hw-blum.jpg" alt="Системы выдвижения Blum и Hettich">
+              <span class="hw-badge">по&nbsp;себестоимости</span>
+            </div>
+            <div class="hw-body">
+              <span class="hw-brand">Blum · Hettich</span>
+              <h3>Системы выдвижения Blum и&nbsp;Hettich</h3>
+            </div>
+          </article>
+
+          <article class="hw-card">
+            <div class="hw-photo">
+              <img src="img/hw-aventos.jpg" alt="Подъёмные механизмы Aventos фирмы Blum">
+              <span class="hw-badge">по&nbsp;себестоимости</span>
+            </div>
+            <div class="hw-body">
+              <span class="hw-brand">Blum</span>
+              <h3>Подъёмные механизмы Aventos Blum</h3>
+            </div>
+          </article>
+        </div>
+
+        <div class="principle-bar">
+          <span class="principle-label">Основной принцип Мебельной компании АСД: «Безупречное качество каждой кухне»</span>
+          <p class="principle-quote">Мы&nbsp;не&nbsp;зарабатываем на&nbsp;качестве, мы&nbsp;делаем качество!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- СПЕЦПРЕДЛОЖЕНИЕ TRISTONE -->
+    <section id="promo" class="section promo">
+      <div class="container">
+        <div class="promo-card">
           <div class="promo-copy">
-            <span class="promo-kicker">Спецпредложение</span>
-            <h3 class="promo-title">Скидка 50% на&nbsp;столешницу из&nbsp;камня TRISTONE</h3>
-            <p class="promo-desc">
-              При&nbsp;заказе кухни со&nbsp;столешницей из&nbsp;искусственного камня «TRISTONE»&nbsp;— скидка&nbsp;50% на&nbsp;изготовление столешницы,
-              накладная мойка Granfest или&nbsp;Ewigstein в&nbsp;подарок, а&nbsp;интегрированная мойка&nbsp;— по&nbsp;себестоимости.
-              Экономия&nbsp;— до&nbsp;30&nbsp;000&nbsp;₽.
-            </p>
+            <span class="section-kicker">Спецпредложение</span>
+            <h2>Сэкономьте до&nbsp;30&nbsp;000&nbsp;₽</h2>
+            <p class="promo-lead">При&nbsp;заказе кухни со&nbsp;столешницей из&nbsp;искусственного камня <strong>«TRISTONE»</strong>:</p>
+
+            <div class="promo-highlight">Скидка на&nbsp;изготовление столешницы&nbsp;— 50%</div>
+
+            <div class="promo-gift">
+              <div class="promo-sink-wrap">
+                <img src="img/promo-sink.png" alt="Накладная мойка GranFest или Ewigstein в подарок">
+              </div>
+              <div class="promo-gift-text">
+                <p><strong>Накладная мойка</strong> из&nbsp;искусственного камня <strong>GranFest</strong> или&nbsp;<strong>Ewigstein</strong>&nbsp;— в&nbsp;подарок!</p>
+                <p class="muted">Интегрированная мойка из&nbsp;материала столешницы&nbsp;— по&nbsp;себестоимости.</p>
+              </div>
+            </div>
           </div>
-          <div class="promo-action">
-            <button class="btn btn-primary js-pick" type="button" data-service="Спецпредложение: кухня со столешницей TRISTONE (скидка 50% + мойка в подарок)">Узнать условия акции</button>
+
+          <div class="promo-form-wrap">
+            <h3>Оформите заявку на&nbsp;замер прямо сейчас</h3>
+            <p class="promo-form-sub">Закрепим условия спецпредложения «TRISTONE» за&nbsp;Вашим номером телефона.</p>
+            <form class="lead-form js-form" data-form-name="Заявка по акции TRISTONE" novalidate>
+              <input type="hidden" name="interest" value="Спецпредложение TRISTONE (скидка 50% на столешницу + мойка в подарок)">
+              <label class="sr-only" for="promoPhone">Телефон</label>
+              <input id="promoPhone" class="input js-phone" type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+              <button type="submit" class="btn btn-primary btn-block">Оформить заявку</button>
+              <label class="consent">
+                <input type="checkbox" class="js-consent" checked required>
+                <span>Согласен(а) с&nbsp;<button type="button" class="link-inline js-open-policy">Политикой конфиденциальности</button>.</span>
+              </label>
+              <div class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- STEPS -->
-    <section class="section section-tinted" id="steps">
+    <!-- 4 ШАГА -->
+    <section id="steps" class="section steps">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-kicker">Простой порядок работы</p>
-            <h2 class="section-title">Достаточно одного визита в&nbsp;офис</h2>
-          </div>
-          <p class="section-note">
-            Проектом занимается тот же специалист, который приезжает на&nbsp;первичные замеры.
-          </p>
+        <div class="section-head center">
+          <span class="section-kicker">Как мы&nbsp;работаем</span>
+          <h2>Чтобы приобрести кухню Вашей мечты,<br>Вам&nbsp;нужно только один&nbsp;раз посетить офис</h2>
         </div>
 
         <div class="steps-grid">
           <article class="step-card">
             <span class="step-num">01</span>
             <h3>Бесплатный замер</h3>
-            <p>Замерщик бесплатно выезжает в&nbsp;черте Кемерово, фиксирует размеры и&nbsp;ваши пожелания.</p>
+            <p>Вы&nbsp;делаете заявку, и&nbsp;замерщик выезжает к&nbsp;Вам <strong>бесплатно</strong>.</p>
           </article>
           <article class="step-card">
             <span class="step-num">02</span>
-            <h3>Дизайн-проекты</h3>
-            <p>Готовим несколько вариантов проекта на&nbsp;выбор, помогаем подобрать фасады и&nbsp;фурнитуру.</p>
+            <h3>Дизайн-проекты на&nbsp;выбор</h3>
+            <p>Мы&nbsp;разрабатываем для&nbsp;Вас несколько дизайн-проектов на&nbsp;выбор.</p>
           </article>
           <article class="step-card">
             <span class="step-num">03</span>
-            <h3>Производство до&nbsp;30&nbsp;дней</h3>
-            <p>Изготавливаем гарнитур на&nbsp;собственном производстве с&nbsp;контролем качества на&nbsp;каждом этапе.</p>
+            <h3>Изготовление до&nbsp;30&nbsp;дней</h3>
+            <p>Наши мастера изготавливают для&nbsp;Вас кухню в&nbsp;срок до&nbsp;30&nbsp;дней.</p>
           </article>
           <article class="step-card">
             <span class="step-num">04</span>
-            <h3>Монтаж и&nbsp;уборка</h3>
-            <p>В&nbsp;удобный день доставляем, собираем, регулируем и&nbsp;убираем за&nbsp;собой. Гарантия&nbsp;— от&nbsp;3&nbsp;лет.</p>
+            <h3>Монтаж и&nbsp;гарантия</h3>
+            <p>В&nbsp;удобный для&nbsp;Вас день мы&nbsp;быстро и&nbsp;качественно монтируем кухню с&nbsp;гарантией от&nbsp;3&nbsp;лет.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- REVIEWS -->
-    <section class="section" id="reviews">
+    <!-- ОТЗЫВЫ -->
+    <section id="reviews" class="section reviews">
       <div class="container">
-        <div class="section-head">
+        <div class="reviews-head">
           <div>
-            <p class="section-kicker">Мнения клиентов</p>
-            <h2 class="section-title">Отзывы о&nbsp;работе АСД</h2>
+            <span class="section-kicker">Реальные истории заказчиков</span>
+            <h2>Отзывы клиентов</h2>
           </div>
-          <div class="rating-badge">
-            <span class="rating-score">5,0</span>
-            <span class="rating-meta">
-              <strong>Рейтинг в&nbsp;2ГИС</strong>
-              <a class="inline-link" href="https://2gis.ru/kemerovo/firm/704215723366662" target="_blank" rel="noopener">33&nbsp;оценки и&nbsp;свежие отзывы →</a>
-            </span>
+          <div class="reviews-meta">
+            <a class="trust-badge trust-badge-light" href="https://2gis.ru/kemerovo/firm/704215723366662" target="_blank" rel="noopener">
+              <span class="trust-star" aria-hidden="true">★</span>
+              <strong>5,0</strong>
+              <span>2ГИС · 33&nbsp;оценки</span>
+            </a>
+            <a class="reviews-more-link" href="https://www.acdmebel.ru/otzyvy" target="_blank" rel="noopener">Больше отзывов&nbsp;→</a>
           </div>
         </div>
 
         <div class="reviews-grid">
-          <article class="card review-card">
-            <p class="review-text">
-              «Всё рассказали подробно, показали, сделали дизайн-проект кухонного гарнитура. Привезли и&nbsp;собрали вовремя.
-              Мебель сделана качественно, видно, что из&nbsp;хорошего материала. Качество, реальные сроки и&nbsp;отличный дизайн!»
-            </p>
-            <footer class="review-author">
-              <strong>Анна Болдырева</strong>
-              <span>директор ООО ТТК «Глобус»</span>
-            </footer>
+          <article class="review-card">
+            <div class="review-author">
+              <img src="img/review-anna.jpg" alt="Анна Болдырева">
+              <div>
+                <h3>Анна Болдырева</h3>
+                <span>директор ООО&nbsp;«ТТК&nbsp;«Глобус»</span>
+              </div>
+            </div>
+            <p>«Мы&nbsp;с&nbsp;мужем обратились в&nbsp;Мебельную компанию АСД. Всё рассказали подробно, показали, сделали дизайн-проект кухонного гарнитура. Привезли и&nbsp;собрали вовремя. Мебель сделана качественно, видно, что из&nbsp;хорошего материала. Качество, реальные сроки и&nbsp;отличный дизайн&nbsp;— три главных составляющих АСД. Уже планирую заказать у&nbsp;ребят прихожую и&nbsp;горку в&nbsp;зал!»</p>
           </article>
 
-          <article class="card review-card">
-            <p class="review-text">
-              «Вместить всё нужное в&nbsp;6,5&nbsp;м² сложно. Выслушав наши пожелания, нарисовали макет кухни, о&nbsp;которой мы и&nbsp;мечтать не&nbsp;могли.
-              На&nbsp;следующей встрече заключили договор. Цена и&nbsp;качество очень порадовали».
-            </p>
-            <footer class="review-author">
-              <strong>Дарья Бочегова</strong>
-              <span>клиент, Кемерово</span>
-            </footer>
+          <article class="review-card">
+            <div class="review-author">
+              <img src="img/review-daria.jpg" alt="Дарья Бочегова">
+              <div>
+                <h3>Дарья Бочегова</h3>
+                <span>клиент в&nbsp;Кемерово</span>
+              </div>
+            </div>
+            <p>«Очень довольны профессионализмом фирмы. Вместить что-либо в&nbsp;6,5&nbsp;м² сложно. Выслушав наши пожелания, специалисты нарисовали макет&nbsp;— о&nbsp;такой кухне мы&nbsp;и&nbsp;мечтать не&nbsp;могли. На&nbsp;следующей встрече заключили договор. Цена и&nbsp;качество очень порадовали. Работа чёткая, профессиональная и&nbsp;с&nbsp;душой. Советуем всем родным и&nbsp;знакомым.»</p>
           </article>
 
-          <article class="card review-card">
-            <p class="review-text">
-              «До АСД был в&nbsp;трёх фирмах. Дмитрий доступно объяснил различия материалов и&nbsp;фурнитуры, предложил, как сделать функциональнее.
-              По&nbsp;срокам вышло быстрее 45&nbsp;дней. Собрали, отрегулировали, за&nbsp;собой пропылесосили».
-            </p>
-            <footer class="review-author">
-              <strong>Никита Морозов</strong>
-              <span>клиент, Кемерово</span>
-            </footer>
+          <article class="review-card">
+            <div class="review-author">
+              <img src="img/review-nikita.jpg" alt="Никита Морозов">
+              <div>
+                <h3>Никита Морозов</h3>
+                <span>клиент в&nbsp;Кемерово</span>
+              </div>
+            </div>
+            <p>«До&nbsp;АСД был в&nbsp;трёх фирмах. Пообщался с&nbsp;Дмитрием&nbsp;— понравилось, что объясняет доступно, даёт советы, как сделать функциональнее, показал различия фурнитуры. По&nbsp;срокам вышло ощутимо быстрее заявленных конкурентами 45&nbsp;дней. Кухню собрали, отрегулировали, за&nbsp;собой убрали и&nbsp;пропылесосили. Могу смело рекомендовать!»</p>
           </article>
-        </div>
-
-        <div class="reviews-more">
-          <a class="btn btn-ghost" href="https://acdmebel.ru/otzyvy" target="_blank" rel="noopener">Читать больше отзывов на&nbsp;acdmebel.ru</a>
         </div>
       </div>
     </section>
 
-    <!-- REQUEST & CONTACTS -->
-    <section class="section section-tinted" id="request">
+    <!-- РАССРОЧКА + ФИНАЛЬНАЯ ЗАЯВКА -->
+    <section id="request" class="section request-section">
       <div class="container request-grid">
-        <div class="contacts-panel">
-          <p class="contacts-kicker">Контакты</p>
-          <h2 class="contacts-title">ООО «Мебельная компания АСД»</h2>
-          <p class="contacts-sub">
-            Приезжайте посмотреть образцы материалов или&nbsp;пригласите замерщика-дизайнера на&nbsp;дом&nbsp;— выезд в&nbsp;черте Кемерово бесплатный.
-          </p>
-
-          <dl class="contacts-list">
-            <div>
-              <dt>Адрес офиса</dt>
-              <dd>г.&nbsp;Кемерово, ул.&nbsp;Джамбула,&nbsp;12А</dd>
-            </div>
-            <div>
-              <dt>Телефоны</dt>
-              <dd>
-                <a href="tel:+79234855286">8 (923) 485-52-86</a>
-                <a href="tel:+73842446640">8 (3842) 44-66-40</a>
-              </dd>
-            </div>
-            <div>
-              <dt>График работы</dt>
-              <dd>Пн–Пт с&nbsp;09:00 · Сб–Вс&nbsp;— по&nbsp;предварительной записи</dd>
-            </div>
-          </dl>
-
-          <div class="contacts-links">
-            <a href="https://vk.ru/acdmebel42" target="_blank" rel="noopener">ВКонтакте</a>
-            <a href="https://2gis.ru/kemerovo/firm/704215723366662" target="_blank" rel="noopener">2ГИС</a>
-            <a href="https://acdmebel.ru" target="_blank" rel="noopener">acdmebel.ru</a>
+        <div class="installment-card">
+          <div class="installment-photo">
+            <img src="img/installment-kitchen.jpg" alt="Угловая бордово-кремовая кухня от компании АСД">
+          </div>
+          <div class="installment-body">
+            <span class="section-kicker">Рассрочка без&nbsp;переплат</span>
+            <h2>Не&nbsp;хватает денег на&nbsp;заказ новой кухни?</h2>
+            <p>Не&nbsp;стоит откладывать&nbsp;— заказывайте сейчас, платите потом. Беспроцентная рассрочка до&nbsp;6&nbsp;месяцев.</p>
+            <button type="button" class="btn btn-outline btn-sm js-pick" data-interest="Условия беспроцентной рассрочки до 6 месяцев">Узнать условия</button>
           </div>
         </div>
 
-        <div class="form-panel">
-          <h2 class="form-title">Оставить заявку на&nbsp;замер</h2>
-          <p class="form-sub">
-            Перезвоним, ответим на&nbsp;вопросы и&nbsp;согласуем удобное время бесплатного выезда замерщика.
-          </p>
+        <div class="request-card">
+          <span class="section-kicker">Бесплатная консультация</span>
+          <h2>Оформите заявку на&nbsp;замер прямо сейчас</h2>
+          <p class="request-sub">Перезвоним, ответим на&nbsp;вопросы и&nbsp;подберём удобное время выезда дизайнера-замерщика.</p>
 
-          <form id="requestForm" novalidate>
+          <form class="lead-form js-form" id="requestForm" data-form-name="Основная заявка" novalidate>
             <div class="field">
-              <label for="clientName">Ваше имя</label>
-              <input id="clientName" name="name" type="text" placeholder="Например, Дмитрий" autocomplete="name">
+              <label for="interestInput">Что интересует</label>
+              <input id="interestInput" class="input" type="text" name="interest" placeholder="Например: кухня с фасадами МДФ или замер">
             </div>
-
-            <div class="field">
-              <label for="clientPhone">Телефон *</label>
-              <input id="clientPhone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
-              <span class="field-error" id="phoneError" role="alert"></span>
+            <div class="field-row">
+              <div class="field">
+                <label for="nameInput">Ваше имя</label>
+                <input id="nameInput" class="input" type="text" name="name" placeholder="Как к Вам обращаться" autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="phoneInput">Телефон *</label>
+                <input id="phoneInput" class="input js-phone" type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+              </div>
             </div>
-
-            <div class="field">
-              <label for="interestField">Что интересует</label>
-              <textarea id="interestField" name="interest" rows="3" placeholder="Стиль кухни, примерные размеры или пожелания (необязательно)"></textarea>
-            </div>
-
+            <button type="submit" class="btn btn-primary btn-block">Оформить заявку</button>
             <label class="consent">
-              <input id="consentCheck" type="checkbox" checked required>
-              <span>Согласен(а) на&nbsp;обработку данных только для&nbsp;обратной связи по&nbsp;заявке</span>
+              <input type="checkbox" class="js-consent" checked required>
+              <span>Согласен(а) с&nbsp;<button type="button" class="link-inline js-open-policy">Политикой конфиденциальности</button>. Данные используются только для&nbsp;обратной связи.</span>
             </label>
-            <span class="field-error" id="consentError" role="alert"></span>
-
-            <button class="btn btn-primary btn-block" type="submit">Записаться на&nbsp;бесплатный замер</button>
+            <div class="form-feedback" role="status" aria-live="polite"></div>
           </form>
-
-          <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
-            <div class="success-icon" aria-hidden="true">✓</div>
-            <h3>Заявка принята</h3>
-            <p id="formSuccessText">Спасибо. Мы свяжемся с&nbsp;вами в&nbsp;рабочее время, чтобы уточнить детали замера.</p>
-            <button class="btn btn-outline btn-sm" id="resetFormBtn" type="button">Отправить ещё одну заявку</button>
-          </div>
         </div>
       </div>
     </section>
+
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <strong>ООО «Мебельная компания АСД»</strong>
-        <span>г.&nbsp;Кемерово, ул.&nbsp;Джамбула,&nbsp;12А</span>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <div class="footer-brand">
+            <span class="brand-mark brand-mark-light">АСД</span>
+            <div class="footer-brand-meta">
+              <strong>ООО «Мебельная компания АСД»</strong>
+              <span>г. Кемерово, ул. Джамбула, 12А</span>
+            </div>
+          </div>
+          <p class="footer-hours">Режим работы: пн–пт с&nbsp;09:00; сб, вс&nbsp;— по&nbsp;предварительной записи.</p>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Разделы</h4>
+          <a href="#catalog">Кухни на&nbsp;заказ</a>
+          <a href="#team">Команда и&nbsp;цех</a>
+          <a href="#hardware">Фурнитура</a>
+          <a href="#promo">Акция TRISTONE</a>
+          <a href="#reviews">Отзывы клиентов</a>
+        </div>
+
+        <div class="footer-contacts">
+          <h4>Контакты</h4>
+          <a class="footer-phone" href="tel:+79234855286">8 (923) 485-52-86</a>
+          <a class="footer-phone" href="tel:+73842446640">8 (3842) 44-66-40</a>
+          <div class="footer-links">
+            <a href="https://vk.ru/acdmebel42" target="_blank" rel="noopener">ВКонтакте</a>
+            <a href="https://2gis.ru/kemerovo/firm/704215723366662" target="_blank" rel="noopener">2ГИС</a>
+            <a href="https://acdmebel.ru/nashi-raboty" target="_blank" rel="noopener">acdmebel.ru</a>
+          </div>
+          <button type="button" class="btn btn-light btn-sm js-pick" data-interest="Заказать обратный звонок">Заказать звонок</button>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="tel:+79234855286">8 (923) 485-52-86</a>
-        <a href="tel:+73842446640">8 (3842) 44-66-40</a>
-        <a href="https://acdmebel.ru" target="_blank" rel="noopener">acdmebel.ru</a>
+
+      <div class="footer-bottom">
+        <button type="button" class="footer-policy js-open-policy">Политика конфиденциальности</button>
+        <p>Информация на&nbsp;сайте предназначена только для&nbsp;совершеннолетних (18+). Данный интернет-сайт носит исключительно информационный характер и&nbsp;ни&nbsp;при&nbsp;каких условиях не&nbsp;является публичной офертой, определяемой статьями 437&nbsp;ГК&nbsp;РФ.</p>
       </div>
     </div>
   </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО ПОЛИТИКИ -->
+  <div class="modal-backdrop" id="policyModal" hidden aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="policyTitle">
+      <div class="modal-head">
+        <h3 id="policyTitle">Политика конфиденциальности</h3>
+        <button type="button" class="modal-close" id="policyClose" aria-label="Закрыть">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>ООО «Мебельная компания АСД» (г. Кемерово, ул. Джамбула, 12А) использует указанные Вами в&nbsp;форме заявки контакты исключительно для&nbsp;обратной связи: уточнения параметров кухни, консультации и&nbsp;согласования времени бесплатного замера.</p>
+        <p>Персональные данные не&nbsp;передаются третьим лицам и&nbsp;не&nbsp;используются для&nbsp;сторонних рассылок. По&nbsp;всем вопросам можно позвонить по&nbsp;телефону <a href="tel:+79234855286">8 (923) 485-52-86</a>.</p>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
