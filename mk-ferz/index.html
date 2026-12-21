@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ферзь — кухни, шкафы и мебель на заказ в Новосибирске</title>
+  <meta name="description" content="Мебельная компания «Ферзь» в Новосибирске. Создаём кухни, шкафы-купе и корпусную мебель без ограничений по форме, цвету и фурнитуре на собственном производстве с 2010 года.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171614'/%3E%3Cpath d='M14 42L10 22l12 9 10-15 10 15 12-9-4 20H14zm2 5h32v4H16v-4z' fill='%23C89D6C'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Мебельная компания Ферзь — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+            <path d="M5 21L3 10l7 5.5L16 7l6 8.5L29 10l-2 11H5z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+            <path d="M6.5 25h19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="16" cy="5.2" r="1.4" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ФЕРЗЬ</span>
+          <span class="brand-sub">мебельная компания</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Основная навигация">
+        <a href="#catalog">Направления</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#advantages">Условия</a>
+        <a href="#steps">Как заказать</a>
+        <a href="#request">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+73832558292" class="header-phone">+7 (383) 255-82-92</a>
+        <a href="#request" class="btn btn-primary btn-sm">Записаться</a>
+        <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="siteNav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Новосибирск · собственное производство с&nbsp;2010&nbsp;года</p>
+          <h1>Кухни и&nbsp;мебель на&nbsp;заказ без ограничений по&nbsp;форме и&nbsp;цвету</h1>
+          <p class="hero-lead">
+            Проектируем и&nbsp;изготавливаем кухни, шкафы-купе и&nbsp;корпусную мебель по&nbsp;индивидуальным размерам.
+            Дизайн-проект, замер, доставка по&nbsp;Новосибирску, монтаж и&nbsp;подключение техники — бесплатно при заказе.
+          </p>
+          <div class="hero-cta">
+            <a href="#request" class="btn btn-primary js-pick" data-pick="Консультация и расчёт проекта">Обсудить проект</a>
+            <a href="#portfolio" class="btn btn-outline">Смотреть работы</a>
+          </div>
+          <div class="hero-facts" aria-label="Ключевые факты о компании">
+            <div class="hero-fact">
+              <strong>с&nbsp;2010&nbsp;года</strong>
+              <span>собственное производство</span>
+            </div>
+            <div class="hero-fact">
+              <strong>4.3 из&nbsp;5</strong>
+              <span>рейтинг в&nbsp;2ГИС · 67&nbsp;оценок</span>
+            </div>
+            <div class="hero-fact">
+              <strong>0&nbsp;₽</strong>
+              <span>замер, проект и&nbsp;монтаж</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img src="img/hero-neoclassic.jpg" alt="Угловая кухня в стиле неоклассика с мраморным фартуком и встроенной техникой от компании Ферзь" width="800" height="651">
+          </div>
+          <div class="hero-badge">
+            <span class="hero-badge-label">В&nbsp;каждой кухне</span>
+            <strong>Доводчики на&nbsp;петли — в&nbsp;подарок</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG / DIRECTIONS -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Что мы изготавливаем</p>
+            <h2>Мебель по&nbsp;индивидуальным размерам</h2>
+          </div>
+          <p class="section-desc">
+            Подбираем конфигурацию, оттенки, фасады и&nbsp;фурнитуру под вашу планировку — без типовых ограничений и&nbsp;лишних компромиссов.
+          </p>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="card direction-card">
+            <div class="card-media">
+              <img src="img/cat-kitchen-island.jpg" alt="Белая классическая кухня с островом и вытяжкой на заказ в Новосибирске" width="725" height="646">
+            </div>
+            <div class="card-body">
+              <h3>Кухни на&nbsp;заказ</h3>
+              <p>Прямые, угловые, с&nbsp;колоннами под встроенную технику и&nbsp;островом — от&nbsp;неоклассики до&nbsp;лаконичного минимализма.</p>
+              <ul class="card-list">
+                <li>Бесплатное подключение техники и&nbsp;сантехники</li>
+                <li>Доводчики на&nbsp;распашные фасады в&nbsp;подарок</li>
+                <li>Карты кафеля и&nbsp;розеток по&nbsp;запросу</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-full js-pick" data-pick="Кухня на заказ">Обсудить кухню</button>
+            </div>
+          </article>
+
+          <article class="card direction-card">
+            <div class="card-media">
+              <img src="img/cat-wardrobe.jpg" alt="Встроенный шкаф-купе с графитовым стеклом от мебельной компании Ферзь" width="800" height="647">
+            </div>
+            <div class="card-body">
+              <h3>Шкафы-купе и&nbsp;гардеробные</h3>
+              <p>Встроенные и&nbsp;корпусные системы хранения до&nbsp;потолка, с&nbsp;фасадами из&nbsp;стекла лакобель, зеркал и&nbsp;плитных материалов.</p>
+              <ul class="card-list">
+                <li>Точная подгонка под нишу и&nbsp;геометрию стен</li>
+                <li>Индивидуальное внутреннее наполнение</li>
+                <li>Доставка и&nbsp;монтаж в&nbsp;черте Новосибирска</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-full js-pick" data-pick="Шкаф-купе или гардеробная">Обсудить шкаф</button>
+            </div>
+          </article>
+
+          <article class="card direction-card">
+            <div class="card-media">
+              <img src="img/cat-living.jpg" alt="Современная гостиная стенка и ТВ-зона в контрастных тонах на заказ" width="800" height="647">
+            </div>
+            <div class="card-body">
+              <h3>Гостиные и&nbsp;корпусная мебель</h3>
+              <p>Подвесные ТВ-зоны, стеллажи, системы хранения для гостиной и&nbsp;прихожей в&nbsp;единой стилистике с&nbsp;остальной квартирой.</p>
+              <ul class="card-list">
+                <li>Любая форма, глубина и&nbsp;комбинация модулей</li>
+                <li>Подбор цвета и&nbsp;текстуры под интерьер</li>
+                <li>Собственное производство и&nbsp;аккуратная сборка</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-full js-pick" data-pick="Гостиная или корпусная мебель">Обсудить проект</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="note-strip">
+          <div class="note-strip-text">
+            <strong>Детская, прихожая или нестандартный проект?</strong>
+            <span>Изготавливаем мебель для любых помещений по&nbsp;индивидуальным эскизам — без ограничений по&nbsp;форме, цвету и&nbsp;фурнитуре.</span>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm js-pick" data-pick="Детская или нестандартная мебель">Оставить заявку</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="section section-muted" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Портфолио</p>
+            <h2>Реализованные проекты кухонь</h2>
+          </div>
+          <a href="https://2gis.ru/novosibirsk/firm/141266769759352" target="_blank" rel="noopener noreferrer" class="text-link">
+            113&nbsp;фото и&nbsp;отзывы в&nbsp;2ГИС &rarr;
+          </a>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="work-card">
+            <div class="work-media">
+              <img src="img/work-white-glass.jpg" alt="Белая угловая кухня со стеклянным фартуком и подсветкой" width="800" height="602">
+            </div>
+            <div class="work-info">
+              <div>
+                <h3>Белый глянец и&nbsp;стеклянный фартук</h3>
+                <p>Угловая планировка, колонна с&nbsp;духовкой и&nbsp;СВЧ</p>
+              </div>
+              <button type="button" class="work-pick js-pick" data-pick="Проект похожий на: Белая кухня со стеклянным фартуком">Хочу похожую</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <img src="img/work-dusty-rose.jpg" alt="Матовая кухня пыльно-розового и молочного оттенка до потолка" width="813" height="646">
+            </div>
+            <div class="work-info">
+              <div>
+                <h3>Пыльная роза и&nbsp;матовый молочный</h3>
+                <p>Антресоли до&nbsp;потолка и&nbsp;встроенная техника в&nbsp;пенале</p>
+              </div>
+              <button type="button" class="work-pick js-pick" data-pick="Проект похожий на: Кухня пыльная роза до потолка">Хочу похожую</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <img src="img/work-scandi-hex.jpg" alt="Светлая скандинавская кухня с шестигранным фартуком" width="800" height="647">
+            </div>
+            <div class="work-info">
+              <div>
+                <h3>Светлая кухня с&nbsp;подсветкой</h3>
+                <p>Лаконичные фасады без ручек, фартук «соты»</p>
+              </div>
+              <button type="button" class="work-pick js-pick" data-pick="Проект похожий на: Светлая кухня без ручек">Хочу похожую</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <img src="img/work-terracotta.jpg" alt="Кухня с терракотовым верхом и графитовыми нижними шкафами" width="800" height="647">
+            </div>
+            <div class="work-info">
+              <div>
+                <h3>Терракотовый верх и&nbsp;графит</h3>
+                <p>Смелый цветовой контраст и&nbsp;угловая столешница</p>
+              </div>
+              <button type="button" class="work-pick js-pick" data-pick="Проект похожий на: Кухня терракота и графит">Хочу похожую</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <img src="img/work-classic-white.jpg" alt="Классическая белая кухня с фрезерованными фасадами и витринами" width="1200" height="1002">
+            </div>
+            <div class="work-info">
+              <div>
+                <h3>Белая классика с&nbsp;витринами</h3>
+                <p>Фрезерованные фасады, стекло и&nbsp;вместительные шкафы</p>
+              </div>
+              <button type="button" class="work-pick js-pick" data-pick="Проект похожий на: Белая классика с витринами">Хочу похожую</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <img src="img/work-concrete-loft.jpg" alt="Современная кухня в стиле лофт с бетонными нижними фасадами" width="800" height="600">
+            </div>
+            <div class="work-info">
+              <div>
+                <h3>Фактура бетона и&nbsp;белый верх</h3>
+                <p>Практичная угловая кухня в&nbsp;стиле современный лофт</p>
+              </div>
+              <button type="button" class="work-pick js-pick" data-pick="Проект похожий на: Кухня с фактурой бетона">Хочу похожую</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVANTAGES / REAL CONDITIONS -->
+    <section class="section" id="advantages">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Условия и&nbsp;сервис</p>
+            <h2>Что входит в&nbsp;заказ бесплатно</h2>
+          </div>
+          <p class="section-desc">
+            Предложения действуют на&nbsp;мебель по&nbsp;индивидуальным размерам, изготовленную на&nbsp;производстве компании «Ферзь».
+          </p>
+        </div>
+
+        <div class="adv-grid">
+          <article class="adv-card">
+            <div class="adv-top">
+              <span class="adv-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 20h16M6 20V8l6-4 6 4v12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M10 20v-5h4v5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="adv-num">01</span>
+            </div>
+            <h3>Дизайн-проект, замер и&nbsp;доставка</h3>
+            <p>Готовим проект мебели, выполняем замер, доставляем и&nbsp;собираем заказ бесплатно в&nbsp;черте города Новосибирск.</p>
+          </article>
+
+          <article class="adv-card">
+            <div class="adv-top">
+              <span class="adv-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="4" width="16" height="16" rx="2.5" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M8 9h8M8 14h2M14 14h2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="adv-num">02</span>
+            </div>
+            <h3>Подключение техники и&nbsp;сантехники</h3>
+            <p>Мастера бесплатно подключат посудомоечную и&nbsp;стиральную машины, духовой шкаф, варочную поверхность, вытяжку, СВЧ и&nbsp;встроенный холодильник (комплектующие предоставляет клиент).</p>
+          </article>
+
+          <article class="adv-card">
+            <div class="adv-top">
+              <span class="adv-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3l2.4 5.2L20 9l-4 4 1 5.8L12 16l-5 2.8L8 13l-4-4 5.6-.8L12 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="adv-num">03</span>
+            </div>
+            <h3>Доводчики на&nbsp;петли — в&nbsp;подарок</h3>
+            <p>Все кухни по&nbsp;индивидуальным размерам комплектуются доводчиками на&nbsp;распашные фасады для плавного и&nbsp;тихого закрывания.</p>
+          </article>
+
+          <article class="adv-card">
+            <div class="adv-top">
+              <span class="adv-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M9 5H5v4M15 5h4v4M9 19H5v-4M15 19h4v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="12" cy="12" r="2.2" stroke="currentColor" stroke-width="1.7"/>
+                </svg>
+              </span>
+              <span class="adv-num">04</span>
+            </div>
+            <h3>Карты кафеля и&nbsp;розеток</h3>
+            <p>По&nbsp;запросу выдаём точные схемы расположения розеток и&nbsp;кафеля под всю встроенную технику, чтобы избежать переделок при ремонте.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEPS -->
+    <section class="section section-muted" id="steps">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Процесс работы</p>
+            <h2>Как заказать мебель в&nbsp;«Ферзе»</h2>
+          </div>
+          <p class="section-desc">
+            Простой и&nbsp;прозрачный путь от&nbsp;вашего плана помещения до&nbsp;установленной кухни с&nbsp;подключённой техникой.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-index">01</span>
+            <h3>Схематичный план помещения</h3>
+            <p>Начертите примерный план с&nbsp;размерами, выпишите нужную технику и&nbsp;сохраните фото интерьеров, которые нравятся.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-index">02</span>
+            <h3>Запись в&nbsp;студию</h3>
+            <p>Согласуем удобное время встречи в&nbsp;студии на&nbsp;ул.&nbsp;Станционная,&nbsp;40, чтобы дизайнер спокойно работал только с&nbsp;вами.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-index">03</span>
+            <h3>Проект и&nbsp;расчёт стоимости</h3>
+            <p>Закладывайте около 2&nbsp;часов на&nbsp;встречу: прорисуем проект, подберём материалы и&nbsp;фурнитуру, рассчитаем стоимость.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-index">04</span>
+            <h3>Чертежи и&nbsp;договор</h3>
+            <p>Подготовка рабочих чертежей и&nbsp;подписание договора. Предоплата&nbsp;70% (наличными или через терминал), остаток — после установки.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-index">05</span>
+            <h3>Схемы и&nbsp;чистовой замер</h3>
+            <p>По&nbsp;запросу выдаём карты кафеля и&nbsp;розеток. Перед запуском в&nbsp;работу проводим точный чистовой замер помещения.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-index">06</span>
+            <h3>Производство и&nbsp;монтаж</h3>
+            <p>Изготавливаем мебель на&nbsp;собственном производстве, доставляем, устанавливаем и&nbsp;бесплатно подключаем технику и&nbsp;сантехнику.</p>
+          </li>
+        </ol>
+
+        <div class="visit-callout">
+          <p>
+            <strong>Просим сообщать о&nbsp;визите заранее</strong> по&nbsp;телефону
+            <a href="tel:+73832558292">+7 (383) 255-82-92</a> — дизайнер ждёт вас к&nbsp;назначенному времени.
+          </p>
+          <a href="#request" class="btn btn-primary btn-sm">Записаться на&nbsp;встречу</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REQUEST & CONTACTS -->
+    <section class="section" id="request">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Контакты и&nbsp;запись</p>
+          <h2>Обсудим ваш проект в&nbsp;студии или в&nbsp;Telegram</h2>
+          <p class="contact-lead">
+            Оставьте номер — свяжемся, ответим на&nbsp;вопросы и&nbsp;подберём удобное время для встречи с&nbsp;дизайнером.
+          </p>
+
+          <dl class="contact-list">
+            <div class="contact-row">
+              <dt>Адрес студии</dt>
+              <dd>г.&nbsp;Новосибирск, ул.&nbsp;Станционная,&nbsp;40, 2&nbsp;этаж</dd>
+            </div>
+            <div class="contact-row">
+              <dt>Режим работы</dt>
+              <dd>По&nbsp;предварительной записи: пн–вт, чт–вс, с&nbsp;10:00</dd>
+            </div>
+            <div class="contact-row">
+              <dt>Телефон</dt>
+              <dd><a href="tel:+73832558292">+7 (383) 255-82-92</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>Эл. почта</dt>
+              <dd><a href="mailto:mail@mk-ferz.ru">mail@mk-ferz.ru</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>Telegram</dt>
+              <dd><a href="https://t.me/design_mkferz" target="_blank" rel="noopener noreferrer">@design_mkferz</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>2ГИС</dt>
+              <dd>
+                <a href="https://2gis.ru/novosibirsk/firm/141266769759352" target="_blank" rel="noopener noreferrer">
+                  Рейтинг 4.3 · 67&nbsp;оценок · 113&nbsp;фото
+                </a>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="contact-messengers">
+            <a href="https://t.me/design_mkferz" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              Написать в&nbsp;Telegram
+            </a>
+            <a href="tel:+73832558292" class="btn btn-outline btn-sm">
+              Позвонить
+            </a>
+          </div>
+        </div>
+
+        <div class="form-panel">
+          <h3>Заявка на&nbsp;проект или консультацию</h3>
+          <p class="form-sub">Укажите имя и&nbsp;телефон — можно сразу отметить интересующий проект.</p>
+
+          <form id="leadForm" novalidate>
+            <div class="field">
+              <label for="leadName">Ваше имя</label>
+              <input type="text" id="leadName" name="name" placeholder="Например, Анна" autocomplete="name">
+            </div>
+
+            <div class="field">
+              <label for="leadPhone">Телефон <span aria-hidden="true">*</span></label>
+              <input type="tel" id="leadPhone" name="phone" placeholder="+7 (___) ___-__-__" inputmode="tel" autocomplete="tel" required>
+              <span class="field-error" id="phoneError" role="alert"></span>
+            </div>
+
+            <div class="field">
+              <label for="leadTopic">Что интересует</label>
+              <input type="text" id="leadTopic" name="topic" placeholder="Кухня, шкаф-купе, гостиная или другой проект">
+            </div>
+
+            <div class="field">
+              <label for="leadNote">Комментарий <span class="muted">(необязательно)</span></label>
+              <textarea id="leadNote" name="note" rows="3" placeholder="Ориентировочные размеры, пожелания или удобное время звонка"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full btn-lg">Записаться к&nbsp;дизайнеру</button>
+            <p class="form-note">
+              Нажимая кнопку, вы соглашаетесь на&nbsp;обратный звонок для консультации. Оплата на&nbsp;сайте не&nbsp;требуется.
+            </p>
+          </form>
+
+          <div class="form-success" id="formSuccess" hidden aria-live="polite">
+            <div class="success-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h4>Заявка сохранена</h4>
+            <p id="formSuccessText"></p>
+            <button type="button" class="btn btn-outline btn-sm" id="formResetBtn">Отправить ещё одну заявку</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand brand-light">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+              <path d="M5 21L3 10l7 5.5L16 7l6 8.5L29 10l-2 11H5z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+              <path d="M6.5 25h19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="16" cy="5.2" r="1.4" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">ФЕРЗЬ</span>
+            <span class="brand-sub">мебельная компания</span>
+          </span>
+        </a>
+        <p>Собственное производство мебели на&nbsp;заказ в&nbsp;Новосибирске с&nbsp;2010&nbsp;года.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <a href="#catalog">Направления</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#advantages">Условия</a>
+        <a href="#steps">Как заказать</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <a href="tel:+73832558292">+7 (383) 255-82-92</a>
+        <a href="mailto:mail@mk-ferz.ru">mail@mk-ferz.ru</a>
+        <a href="https://t.me/design_mkferz" target="_blank" rel="noopener noreferrer">Telegram: @design_mkferz</a>
+        <span>ул.&nbsp;Станционная,&nbsp;40, 2&nbsp;этаж</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy;&nbsp;2010–2026 Мебельная компания «Ферзь», г.&nbsp;Новосибирск</span>
+      <a href="https://2gis.ru/novosibirsk/firm/141266769759352" target="_blank" rel="noopener noreferrer">Карточка в&nbsp;2ГИС</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

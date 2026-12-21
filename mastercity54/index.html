@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>МастерСити — ремонт и отделка квартир под ключ в Новосибирске</title>
+  <meta name="description" content="Ремонт и отделка квартир, коттеджей, офисов и коммерческих помещений под ключ в Новосибирске. Смета и договор подряда, гарантия 3 года, рейтинг 2ГИС 4.8." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314181F'/%3E%3Cpath d='M7 22V14l5-4 4 3 4-5 5 4v10' fill='none' stroke='%23E6AF38' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 22h18' stroke='%23FFFFFF' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="МастерСити — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+            <path d="M5 20V12.5L10 8.5L14 11.5L18.5 6.5L23 10.5V20" stroke="#E6AF38" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 20.5H24" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <rect x="11.5" y="14.5" width="2.2" height="2.2" rx="0.4" fill="#E6AF38"/>
+            <rect x="16.3" y="14.5" width="2.2" height="2.2" rx="0.4" fill="#E6AF38"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">МастерСити</span>
+          <span class="brand-city">Новосибирск</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#request">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79134628874" class="header-phone">+7 (913) 462-88-74</a>
+        <a href="#request" class="btn btn-primary btn-sm header-cta">Оставить заявку</a>
+        <a href="tel:+79134628874" class="mobile-call-btn" aria-label="Позвонить +7 913 462-88-74">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </a>
+        <button type="button" class="burger-btn" id="burger-btn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="container drawer-inner">
+        <a href="#services" class="drawer-link">Услуги</a>
+        <a href="#prices" class="drawer-link">Цены и&nbsp;форматы</a>
+        <a href="#advantages" class="drawer-link">Преимущества и&nbsp;этапы</a>
+        <a href="#request" class="drawer-link">Заявка и&nbsp;контакты</a>
+        <div class="drawer-meta">
+          <a href="tel:+79134628874" class="drawer-phone">+7 (913) 462-88-74</a>
+          <p>Ежедневно, 9:00–20:00 · Новосибирск</p>
+          <div class="drawer-messengers">
+            <a href="https://t.me/mastercity54" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a href="https://max.ru/u/f9LHodD0cOKFqEoNO2uOXjUec5XCGEyzKOFNe60qbpf7SDHBAasrhY-EF-Y" target="_blank" rel="noopener noreferrer">MAX</a>
+            <a href="https://vk.com/mc154" target="_blank" rel="noopener noreferrer">VK</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Новосибирск · Ежедневно 9:00–20:00</span>
+          </div>
+          <h1 class="hero-title">
+            Ремонт и&nbsp;отделка квартир <span class="hl">под&nbsp;ключ</span> в&nbsp;Новосибирске
+          </h1>
+          <p class="hero-lead">
+            Выполняем ремонт квартир, коттеджей и&nbsp;коммерческих помещений по&nbsp;договору подряда и&nbsp;смете. Соблюдение СНиП, гарантия&nbsp;3&nbsp;года и&nbsp;уборка после сдачи объекта.
+          </p>
+          <div class="hero-actions">
+            <a href="#request" class="btn btn-primary btn-lg">Оставить заявку</a>
+            <a href="#prices" class="btn btn-secondary btn-lg">Смотреть цены</a>
+          </div>
+          <div class="hero-facts" aria-label="Ключевые показатели">
+            <div class="fact-item">
+              <strong class="fact-num">4.8 <span class="star" aria-hidden="true">★</span></strong>
+              <span class="fact-label">Рейтинг 2ГИС · 25&nbsp;оценок</span>
+            </div>
+            <div class="fact-divider" aria-hidden="true"></div>
+            <div class="fact-item">
+              <strong class="fact-num">от&nbsp;2&nbsp;800&nbsp;₽/м²</strong>
+              <span class="fact-label">Косметический ремонт</span>
+            </div>
+            <div class="fact-divider" aria-hidden="true"></div>
+            <div class="fact-item">
+              <strong class="fact-num">3&nbsp;года</strong>
+              <span class="fact-label">Гарантия на&nbsp;работы</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-media-frame">
+            <img
+              src="img/hero-living.jpg"
+              alt="Современный ремонт гостиной с тёплой подсветкой от компании МастерСити"
+              width="1200"
+              height="800"
+            />
+            <div class="hero-badge" aria-label="Карточка компании в 2ГИС">
+              <div class="badge-score">4.8</div>
+              <div class="badge-copy">
+                <strong>2ГИС · 25&nbsp;оценок</strong>
+                <span>78&nbsp;фото · отзывы клиентов</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SERVICES -->
+    <section class="section section-surface" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Направления работы</span>
+            <h2 class="section-title">Жилые и&nbsp;коммерческие объекты под&nbsp;ключ</h2>
+          </div>
+          <p class="section-desc">
+            Берём на&nbsp;себя весь цикл отделки — от&nbsp;черновых работ и&nbsp;инженерии до&nbsp;финишных покрытий и&nbsp;уборки помещения.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="card-media">
+              <img src="img/srv-apartment.jpg" alt="Ремонт квартир под ключ в Новосибирске" width="1200" height="815" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">от&nbsp;2&nbsp;800&nbsp;₽/м²</span>
+              <h3 class="card-title">Ремонт квартир</h3>
+              <p class="card-text">Косметическая, капитальная и&nbsp;комплексная отделка в&nbsp;новостройках и&nbsp;вторичном жилье.</p>
+              <button type="button" class="card-link js-pick" data-service="Ремонт квартир под ключ">
+                Обсудить проект <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="card-media">
+              <img src="img/srv-bathroom.jpg" alt="Ремонт ванных комнат и санузлов" width="1200" height="800" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Плитка · Сантехника</span>
+              <h3 class="card-title">Ванные и&nbsp;санузлы</h3>
+              <p class="card-text">Разводка труб, гидроизоляция, укладка плитки и&nbsp;монтаж душевых кабин и&nbsp;сантехники.</p>
+              <button type="button" class="card-link js-pick" data-service="Ремонт ванной комнаты / санузла">
+                Уточнить стоимость <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="card-media">
+              <img src="img/srv-cottage.jpg" alt="Ремонт коттеджей и загородных домов" width="1024" height="614" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Дизайн · Отделка</span>
+              <h3 class="card-title">Коттеджи и&nbsp;дома</h3>
+              <p class="card-text">Комплексные работы: от&nbsp;проекта и&nbsp;перепланировки помещений до&nbsp;чистовой отделки.</p>
+              <button type="button" class="card-link js-pick" data-service="Ремонт коттеджа или загородного дома">
+                Обсудить проект <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="card-media">
+              <img src="img/srv-office.jpg" alt="Ремонт офисов в Новосибирске" width="1200" height="800" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">По&nbsp;нормам СНиП</span>
+              <h3 class="card-title">Ремонт офисов</h3>
+              <p class="card-text">Сертифицированные материалы и&nbsp;смеси, закупка без лишних наценок и&nbsp;сдача точно в&nbsp;срок.</p>
+              <button type="button" class="card-link js-pick" data-service="Ремонт офиса">
+                Запросить расчёт <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="card-media">
+              <img src="img/srv-rough.jpg" alt="Черновая отделка и стяжка пола" width="1063" height="797" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">от&nbsp;3&nbsp;000&nbsp;₽/м²</span>
+              <h3 class="card-title">Черновая отделка</h3>
+              <p class="card-text">Стяжка и&nbsp;выравнивание пола по&nbsp;маякам, штукатурка стен и&nbsp;подготовка под&nbsp;чистовые покрытия.</p>
+              <button type="button" class="card-link js-pick" data-service="Черновая отделка / стяжка пола">
+                Рассчитать объём <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="card-media">
+              <img src="img/srv-tile.jpg" alt="Укладка керамогранита и плитки" width="1200" height="800" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Стены · Полы · Рез&nbsp;45°</span>
+              <h3 class="card-title">Плитка и&nbsp;керамогранит</h3>
+              <p class="card-text">Облицовка стен и&nbsp;полов, рез под&nbsp;45&nbsp;градусов, затирка швов и&nbsp;монтаж керамического плинтуса.</p>
+              <button type="button" class="card-link js-pick" data-service="Укладка плитки и керамогранита">
+                Уточнить стоимость <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="card-media">
+              <img src="img/srv-pool.jpg" alt="Отделка бассейнов и саун" width="1200" height="800" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Влагостойкие решения</span>
+              <h3 class="card-title">Бассейны и&nbsp;сауны</h3>
+              <p class="card-text">Мозаика, облицовка влажных зон и&nbsp;безопасные для&nbsp;здоровья отделочные материалы.</p>
+              <button type="button" class="card-link js-pick" data-service="Отделка бассейна или сауны">
+                Обсудить проект <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="card-media">
+              <img src="img/srv-salon.jpg" alt="Ремонт салонов красоты, магазинов и кафе" width="1024" height="681" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Коммерческие объекты</span>
+              <h3 class="card-title">Салоны, магазины, кафе</h3>
+              <p class="card-text">Отделка фитнес-клубов, бьюти-студий, торговых залов, кафе и&nbsp;ресторанов под&nbsp;ваш стиль.</p>
+              <button type="button" class="card-link js-pick" data-service="Ремонт салона красоты / магазина / кафе">
+                Запросить расчёт <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PRICES -->
+    <section class="section" id="prices">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Открытые расценки</span>
+            <h2 class="section-title">Форматы ремонта и&nbsp;прайс на&nbsp;работы</h2>
+          </div>
+          <p class="section-desc">
+            Ориентировочные расценки на&nbsp;работы. Точная сумма фиксируется после замера в&nbsp;сводном сметном расчёте.
+          </p>
+        </div>
+
+        <div class="tiers-grid">
+          <article class="tier-card">
+            <div class="tier-top">
+              <span class="tier-tag">С&nbsp;материалами</span>
+              <h3 class="tier-name">«Эконом»</h3>
+              <div class="tier-price">от&nbsp;12&nbsp;000&nbsp;<span>₽/м²</span></div>
+            </div>
+            <ul class="tier-list">
+              <li>Обновление отделки без сложного демонтажа</li>
+              <li>Покраска, обои и&nbsp;замена напольного покрытия</li>
+              <li>Прозрачная отчётность расхода средств</li>
+            </ul>
+            <button type="button" class="btn btn-outline tier-btn js-pick" data-service="Комплексный ремонт «Эконом» (от 12 000 ₽/м²)">
+              Выбрать формат
+            </button>
+          </article>
+
+          <article class="tier-card tier-featured">
+            <div class="tier-top">
+              <span class="tier-tag tag-gold">Популярный выбор</span>
+              <h3 class="tier-name">«Оптима»</h3>
+              <div class="tier-price">от&nbsp;18&nbsp;000&nbsp;<span>₽/м²</span></div>
+            </div>
+            <ul class="tier-list">
+              <li>Выравнивание стен и&nbsp;устройство стяжки пола</li>
+              <li>Разводка электрики и&nbsp;замена дверей</li>
+              <li>Гарантия 3&nbsp;года и&nbsp;уборка помещения после сдачи</li>
+            </ul>
+            <button type="button" class="btn btn-primary tier-btn js-pick" data-service="Комплексный ремонт «Оптима» (от 18 000 ₽/м²)">
+              Выбрать формат
+            </button>
+          </article>
+
+          <article class="tier-card">
+            <div class="tier-top">
+              <span class="tier-tag">Премиум-уровень</span>
+              <h3 class="tier-name">«Евро»</h3>
+              <div class="tier-price">от&nbsp;24&nbsp;000&nbsp;<span>₽/м²</span></div>
+            </div>
+            <ul class="tier-list">
+              <li>Дизайн-проект и&nbsp;премиальные материалы</li>
+              <li>Тёплый пол и&nbsp;современные инженерные системы</li>
+              <li>Контроль качества на&nbsp;каждом этапе</li>
+            </ul>
+            <button type="button" class="btn btn-outline tier-btn js-pick" data-service="Комплексный ремонт «Евро» (от 24 000 ₽/м²)">
+              Выбрать формат
+            </button>
+          </article>
+        </div>
+
+        <div class="qf-wrap">
+          <div class="qf-caption">
+            <span>Только работы, без материалов</span>
+            <span>Ориентировочно за&nbsp;м²</span>
+          </div>
+          <div class="quick-formats" aria-label="Форматы ремонта без материалов">
+            <div class="qf-item">
+              <span>Косметический</span>
+              <strong>от&nbsp;2&nbsp;800&nbsp;₽/м²</strong>
+            </div>
+            <div class="qf-item">
+              <span>Черновая отделка</span>
+              <strong>от&nbsp;3&nbsp;000&nbsp;₽/м²</strong>
+            </div>
+            <div class="qf-item">
+              <span>Капитальный</span>
+              <strong>от&nbsp;8&nbsp;000&nbsp;₽/м²</strong>
+            </div>
+            <div class="qf-item">
+              <span>Элитный</span>
+              <strong>от&nbsp;10&nbsp;000&nbsp;₽/м²</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-detail-grid">
+          <div class="price-table-card">
+            <div class="price-table-head">
+              <h3>Базовые позиции из&nbsp;прайс-листа</h3>
+              <span>Примерные ставки без материалов · ед.&nbsp;изм. и&nbsp;объём уточняются при замере</span>
+            </div>
+            <div class="price-rows">
+              <div class="price-row">
+                <span>Монтаж натяжных потолков</span>
+                <strong>от&nbsp;290&nbsp;₽/м²</strong>
+              </div>
+              <div class="price-row">
+                <span>Устройство стяжки пола до&nbsp;5&nbsp;см (по&nbsp;маякам)</span>
+                <strong>от&nbsp;400&nbsp;₽</strong>
+              </div>
+              <div class="price-row">
+                <span>Штукатурка и&nbsp;выравнивание стен</span>
+                <strong>от&nbsp;400&nbsp;₽</strong>
+              </div>
+              <div class="price-row">
+                <span>Шпатлёвка стен под&nbsp;покраску</span>
+                <strong>от&nbsp;300&nbsp;₽</strong>
+              </div>
+              <div class="price-row">
+                <span>Укладка ламината</span>
+                <strong>от&nbsp;450&nbsp;₽</strong>
+              </div>
+              <div class="price-row">
+                <span>Облицовка стен кафельной плиткой</span>
+                <strong>от&nbsp;1&nbsp;000&nbsp;₽</strong>
+              </div>
+              <div class="price-row">
+                <span>Облицовка пола керамогранитом</span>
+                <strong>от&nbsp;1&nbsp;200&nbsp;₽</strong>
+              </div>
+              <div class="price-row">
+                <span>Рез плитки под&nbsp;45&nbsp;градусов</span>
+                <strong>от&nbsp;500&nbsp;₽</strong>
+              </div>
+            </div>
+            <div class="promo-strip">
+              <span class="promo-badge">Акция</span>
+              <p>Скидка <strong>−3% за&nbsp;отзыв</strong> — подробности уточняйте у&nbsp;менеджера при заказе расчёта.</p>
+            </div>
+          </div>
+
+          <aside class="electric-card">
+            <div class="electric-media">
+              <img src="img/srv-electric.jpg" alt="Аккуратный электромонтаж и установка розеток" width="1200" height="686" />
+            </div>
+            <div class="electric-body">
+              <span class="card-meta">Инженерные работы</span>
+              <h3>Электрика, сантехника и&nbsp;чистовой монтаж</h3>
+              <p>Согласованная работа бригад без простоев: разводка кабеля и&nbsp;щитов, монтаж труб и&nbsp;коллекторов, установка сантехники, розеток и&nbsp;подсветки.</p>
+              <button type="button" class="card-link js-pick" data-service="Электромонтаж и сантехнические работы">
+                Уточнить расценки <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ADVANTAGES & STEPS -->
+    <section class="section section-surface" id="advantages">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Почему выбирают нас</span>
+            <h2 class="section-title">Понятные условия и&nbsp;ответственность за&nbsp;срок</h2>
+          </div>
+          <a href="https://2gis.ru/novosibirsk/firm/70000001089840796" target="_blank" rel="noopener noreferrer" class="gis-summary-card" aria-label="Открыть карточку МастерСити в 2ГИС">
+            <div class="gis-score">4.8</div>
+            <div class="gis-copy">
+              <strong>2ГИС · 25&nbsp;оценок</strong>
+              <span>78&nbsp;фотографий · открыть отзывы&nbsp;↗</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="adv-grid">
+          <article class="adv-card">
+            <span class="adv-num">01</span>
+            <h3>Гарантия 3&nbsp;года</h3>
+            <p>Заключаем договор подряда и&nbsp;несём ответственность за&nbsp;качество отделки и&nbsp;соблюдение регламентов СНиП.</p>
+          </article>
+          <article class="adv-card">
+            <span class="adv-num">02</span>
+            <h3>Работа без посредников</h3>
+            <p>Собственные мастера и&nbsp;закупка материалов у&nbsp;проверенных поставщиков без лишних наценок.</p>
+          </article>
+          <article class="adv-card">
+            <span class="adv-num">03</span>
+            <h3>Отчётность и&nbsp;смета</h3>
+            <p>Фиксируем стоимость по&nbsp;сводному сметному расчёту и&nbsp;предоставляем полную отчётность расхода средств.</p>
+          </article>
+          <article class="adv-card">
+            <span class="adv-num">04</span>
+            <h3>Чистая сдача в&nbsp;срок</h3>
+            <p>По&nbsp;завершении ремонта выносим строительные отходы и&nbsp;проводим уборку, чтобы можно было сразу заехать.</p>
+          </article>
+        </div>
+
+        <div class="steps-block">
+          <div class="steps-title-row">
+            <h3>Как проходит ремонт</h3>
+            <span>От&nbsp;первого звонка до&nbsp;передачи ключей</span>
+          </div>
+          <div class="steps-grid">
+            <div class="step-item">
+              <span class="step-index">Шаг 1</span>
+              <h4>Консультация</h4>
+              <p>Отвечаем на&nbsp;вопросы по&nbsp;телефону или в&nbsp;мессенджере, ориентируем по&nbsp;ценам и&nbsp;срокам.</p>
+            </div>
+            <div class="step-item">
+              <span class="step-index">Шаг 2</span>
+              <h4>Замер и&nbsp;смета</h4>
+              <p>Фиксируем перечень работ, материалы и&nbsp;итоговую стоимость в&nbsp;сметном расчёте.</p>
+            </div>
+            <div class="step-item">
+              <span class="step-index">Шаг 3</span>
+              <h4>Работы и&nbsp;контроль</h4>
+              <p>Выполняем отделку по&nbsp;договору подряда с&nbsp;контролем качества на&nbsp;каждом этапе.</p>
+            </div>
+            <div class="step-item">
+              <span class="step-index">Шаг 4</span>
+              <h4>Сдача и&nbsp;гарантия</h4>
+              <p>Выносим мусор, убираем помещение и&nbsp;оформляем гарантию&nbsp;3&nbsp;года.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. REQUEST & CONTACTS -->
+    <section class="section" id="request">
+      <div class="container request-grid">
+        <div class="contacts-col">
+          <span class="section-kicker">Контакты в&nbsp;Новосибирске</span>
+          <h2 class="section-title">Обсудим ваш ремонт и&nbsp;подготовим смету</h2>
+          <p class="contacts-lead">
+            Работаем ежедневно без выходных. Напишите в&nbsp;удобный мессенджер, позвоните или оставьте заявку справа — ответим и&nbsp;сориентируем по&nbsp;срокам и&nbsp;стоимости.
+          </p>
+
+          <div class="contact-list">
+            <a href="tel:+79134628874" class="contact-row">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span class="contact-info">
+                <small>Телефон</small>
+                <strong>+7 (913) 462-88-74</strong>
+              </span>
+            </a>
+
+            <a href="mailto:remont@mastercity54.ru" class="contact-row">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <span class="contact-info">
+                <small>Электронная почта</small>
+                <strong>remont@mastercity54.ru</strong>
+              </span>
+            </a>
+
+            <div class="contact-row contact-static">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span class="contact-info">
+                <small>Адрес офиса в&nbsp;Новосибирске</small>
+                <strong>ул.&nbsp;Троллейная, 87, офис&nbsp;236, 2&nbsp;этаж</strong>
+                <span class="contact-note">Также офис на&nbsp;пл.&nbsp;Карла Маркса,&nbsp;1 — уточняйте удобную точку встречи при звонке.</span>
+              </span>
+            </div>
+
+            <div class="contact-row contact-static">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <span class="contact-info">
+                <small>График работы</small>
+                <strong>Ежедневно, 9:00–20:00</strong>
+              </span>
+            </div>
+          </div>
+
+          <div class="messengers-row" aria-label="Мессенджеры и площадки">
+            <a href="https://t.me/mastercity54" target="_blank" rel="noopener noreferrer" class="msg-pill">Telegram</a>
+            <a href="https://max.ru/u/f9LHodD0cOKFqEoNO2uOXjUec5XCGEyzKOFNe60qbpf7SDHBAasrhY-EF-Y" target="_blank" rel="noopener noreferrer" class="msg-pill">MAX</a>
+            <a href="https://vk.com/mc154" target="_blank" rel="noopener noreferrer" class="msg-pill">ВКонтакте</a>
+            <a href="https://2gis.ru/novosibirsk/firm/70000001089840796" target="_blank" rel="noopener noreferrer" class="msg-pill">2ГИС</a>
+            <a href="https://youtube.com/channel/UCGseJ1LhveaohH22p21KVDg" target="_blank" rel="noopener noreferrer" class="msg-pill">YouTube</a>
+          </div>
+        </div>
+
+        <div class="form-col">
+          <div class="form-card">
+            <h3>Оставить заявку</h3>
+            <p class="form-subtitle">Перезвоним в&nbsp;рабочее время (9:00–20:00) и&nbsp;подскажем ориентировочную стоимость и&nbsp;сроки.</p>
+
+            <form id="request-form" novalidate>
+              <div class="field">
+                <label for="f-name">Ваше имя</label>
+                <input type="text" id="f-name" name="name" placeholder="Например, Андрей" autocomplete="name" />
+              </div>
+
+              <div class="field">
+                <label for="f-phone">Телефон <span class="req">*</span></label>
+                <input type="tel" id="f-phone" name="phone" placeholder="+7 (999) 000-00-00" autocomplete="tel" required />
+                <span class="field-error" id="phone-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="f-service">Что интересует</label>
+                <textarea id="f-service" name="service" rows="3" placeholder="Например: капитальный ремонт двухкомнатной квартиры, 56 м²"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg form-submit">Отправить заявку</button>
+              <p class="form-legal">Нажимая кнопку, вы соглашаетесь на&nbsp;обработку указанных данных для связи по&nbsp;вашему обращению.</p>
+            </form>
+
+            <div class="form-success" id="form-success" hidden aria-live="polite">
+              <div class="success-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <h4>Заявка принята</h4>
+              <p id="success-text">Спасибо! Мы свяжемся с&nbsp;вами по&nbsp;указанному номеру в&nbsp;рабочее время (9:00–20:00).</p>
+              <p class="demo-note">Демонстрационный режим формы: при переносе на&nbsp;домен подключается отправка в&nbsp;Telegram, MAX или на&nbsp;почту remont@mastercity54.ru.</p>
+              <button type="button" class="btn btn-secondary btn-sm" id="form-reset-btn">Отправить ещё одну</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand brand-light">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 28 28" fill="none">
+              <path d="M5 20V12.5L10 8.5L14 11.5L18.5 6.5L23 10.5V20" stroke="#E6AF38" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M4 20.5H24" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">МастерСити</span>
+            <span class="brand-city">Ремонт и&nbsp;отделка в&nbsp;Новосибирске</span>
+          </span>
+        </a>
+        <p class="footer-copy">© 2011–2026 МастерСити. Информация на&nbsp;сайте носит ознакомительный характер.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#request">Контакты</a>
+      </div>
+
+      <div class="footer-contacts">
+        <a href="tel:+79134628874" class="footer-phone">+7 (913) 462-88-74</a>
+        <a href="mailto:remont@mastercity54.ru" class="footer-mail">remont@mastercity54.ru</a>
+        <span class="footer-hours">Ежедневно, 9:00–20:00</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

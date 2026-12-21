@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIN'ON SERVICE — Кузовной ремонт и покраска авто в Новосибирске</title>
+  <meta name="description" content="Кузовной ремонт и покраска автомобилей в камере в Новосибирске. Восстановление геометрии на стапеле, полировка, оптика, антикор, сварка. Рейтинг 4.8 в 2ГИС. ул. Демьяна Бедного, 55 к2, бокс 5.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2311151B'/%3E%3Cpath d='M16 42L24 22L32 34L40 22L48 42' fill='none' stroke='%23F2B430' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 47H48' stroke='%23F2B430' stroke-width='3' stroke-linecap='round' opacity='0.55'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="MIN'ON SERVICE — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="22" height="22" fill="none">
+            <path d="M7 24L12.5 11L18 19.5L23.5 11L29 24" stroke="#F2B430" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M7 28H29" stroke="#F2B430" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">MIN'ON SERVICE</span>
+          <span class="brand-sub">Кузовной ремонт · Новосибирск</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#works">Примеры работ</a>
+        <a href="#advantages">О&nbsp;сервисе</a>
+        <a href="#request">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+79930209495">+7 993 020-94-95</a>
+        <a class="btn btn-dark btn-sm" href="#request">Оценить по&nbsp;фото</a>
+        <button class="burger" type="button" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#services">Услуги</a>
+      <a href="#works">Примеры работ</a>
+      <a href="#advantages">О&nbsp;сервисе</a>
+      <a href="#request">Контакты</a>
+      <div class="mobile-nav-actions">
+        <a class="btn btn-primary btn-block" href="https://t.me/PavelMinon" target="_blank" rel="noopener">Написать в&nbsp;Telegram</a>
+        <a class="btn btn-outline btn-block" href="tel:+79930209495">+7 993 020-94-95</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="badge-star" aria-hidden="true">★</span>
+            <span><strong>4.8</strong> в&nbsp;2ГИС · 24&nbsp;оценки · м.&nbsp;Маршала Покрышкина</span>
+          </div>
+
+          <h1 class="hero-title">Кузовной ремонт и&nbsp;покраска авто в&nbsp;Новосибирске</h1>
+
+          <p class="hero-lead">
+            Покраска в&nbsp;камере на&nbsp;итальянском оборудовании, восстановление геометрии на&nbsp;стапеле, полировка и&nbsp;сварка. Отправьте фото повреждений&nbsp;— сориентируем по&nbsp;стоимости.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#request">
+              <span>Узнать стоимость по&nbsp;фото</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-outline btn-lg" href="tel:+79930209495">Позвонить</a>
+          </div>
+
+          <dl class="hero-facts">
+            <div class="hero-fact">
+              <dt>Адрес</dt>
+              <dd>ул. Демьяна Бедного, 55&nbsp;к2, бокс&nbsp;5</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>График</dt>
+              <dd>Открытие с&nbsp;10:00</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Фото работ</dt>
+              <dd>174&nbsp;снимка в&nbsp;2ГИС</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-photo-frame">
+            <img src="img/hero-lexus.jpg" alt="Свежепокрашенный кузов Lexus RX в камере MIN'ON SERVICE" width="1080" height="880">
+            <div class="hero-photo-caption">
+              <span class="caption-dot" aria-hidden="true"></span>
+              <span>Покраска в&nbsp;камере · гарантия на&nbsp;работу</span>
+            </div>
+          </div>
+          <div class="hero-float-card" aria-label="Рейтинг и контакты">
+            <div class="float-metric">4.8<span>/5</span></div>
+            <div class="float-meta">
+              <strong>Рейтинг в&nbsp;2ГИС</strong>
+              <span>Свежие отзывы владельцев</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-white" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Услуги сервиса</span>
+            <h2 class="section-title">Полный цикл кузовных и&nbsp;малярных работ</h2>
+          </div>
+          <p class="section-desc">Берёмся за&nbsp;задачи любой сложности: от&nbsp;полировки фар до&nbsp;восстановления геометрии после ДТП. Стоимость рассчитываем по&nbsp;фото или&nbsp;при&nbsp;осмотре в&nbsp;боксе.</p>
+        </div>
+
+        <div class="services-top-grid">
+          <article class="service-card">
+            <div class="service-media">
+              <img src="img/srv-paint.jpg" alt="Покраска элемента кузова в малярной камере" width="960" height="600">
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Покраска автомобиля</h3>
+              <p class="service-text">Выполняем локальную и&nbsp;полную окраску элементов в&nbsp;покрасочной камере с&nbsp;соблюдением технологии сушки.</p>
+              <ul class="service-list">
+                <li>Покраска в&nbsp;камере</li>
+                <li>Итальянское оборудование</li>
+                <li>Качественные материалы</li>
+                <li>Гарантия на&nbsp;покраску</li>
+              </ul>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-service="Покраска автомобиля">Запросить оценку</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-media">
+              <img src="img/srv-stapel.jpg" alt="Автомобиль на стапеле для восстановления геометрии кузова" width="960" height="600">
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Восстановление геометрии</h3>
+              <p class="service-text">Вытягиваем несущие элементы кузова на&nbsp;стапеле, устраняем вмятины и&nbsp;восстанавливаем заводские зазоры.</p>
+              <ul class="service-list">
+                <li>Производится на&nbsp;стапеле</li>
+                <li>Ремонт вмятин</li>
+                <li>Сварочные работы</li>
+                <li>Любая сложность работ</li>
+              </ul>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-service="Восстановление геометрии на стапеле">Запросить оценку</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-media">
+              <img src="img/srv-polish.jpg" alt="Полировка чёрного кузова до зеркального блеска" width="960" height="600">
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Полировка и&nbsp;защита</h3>
+              <p class="service-text">Возвращаем глубину цвета и&nbsp;глянец лакокрасочному покрытию, наносим защитные составы от&nbsp;внешних воздействий.</p>
+              <ul class="service-list">
+                <li>Лёгкая полировка</li>
+                <li>Глубокая полировка</li>
+                <li>Профессиональные пасты</li>
+                <li>Покрытие жидким стеклом</li>
+              </ul>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-service="Полировка кузова и жидкое стекло">Запросить оценку</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="services-bottom-grid">
+          <article class="service-card service-card-wide">
+            <div class="service-media ba-frame">
+              <img src="img/srv-optics.jpg" alt="Полировка фар до и после восстановления прозрачности" width="1080" height="420">
+              <span class="ba-label ba-before">ДО</span>
+              <span class="ba-label ba-after">ПОСЛЕ</span>
+            </div>
+            <div class="service-body">
+              <div class="service-wide-top">
+                <h3 class="service-title">Полировка оптики</h3>
+                <span class="chip">Восстановление света</span>
+              </div>
+              <p class="service-text">Выполняем как лёгкую, так и&nbsp;глубокую восстановительную полировку фар&nbsp;— убираем помутнение и&nbsp;желтизну пластика.</p>
+              <button class="btn btn-outline btn-sm-wide js-pick" type="button" data-service="Полировка оптики">Запросить оценку</button>
+            </div>
+          </article>
+
+          <article class="service-card service-card-accent">
+            <div class="service-body service-body-full">
+              <div class="accent-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3 class="service-title">Антикоррозийная обработка и&nbsp;ремонт металла</h3>
+              <p class="service-text">Останавливаем коррозию, восстанавливаем проблемные зоны кузова и&nbsp;защищаем металл от&nbsp;реагентов и&nbsp;влаги.</p>
+              <div class="tag-group">
+                <span class="tag">Профилактика</span>
+                <span class="tag">Ремонт ржавчины</span>
+                <span class="tag">Замена порогов</span>
+                <span class="tag">Скрытые полости</span>
+                <span class="tag">Сварка</span>
+              </div>
+              <button class="btn btn-dark btn-block js-pick" type="button" data-service="Антикоррозийная обработка и замена порогов">Запросить оценку</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section class="section section-muted" id="works">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Реальные кейсы</span>
+            <h2 class="section-title">Примеры работ: до&nbsp;и&nbsp;после ремонта</h2>
+          </div>
+          <p class="section-desc">Фотографии автомобилей, восстановленных в&nbsp;нашем боксе на&nbsp;ул.&nbsp;Демьяна Бедного,&nbsp;55&nbsp;к2. Ещё больше работ&nbsp;— в&nbsp;карточке 2ГИС и&nbsp;ВКонтакте.</p>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card">
+            <div class="ba-frame work-media">
+              <img src="img/work-rangerover.jpg" alt="Range Rover Sport до и после кузовного ремонта и покраски" width="1200" height="420">
+              <span class="ba-label ba-before">ДО</span>
+              <span class="ba-label ba-after">ПОСЛЕ</span>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3>Range Rover Sport</h3>
+                <span class="work-tag">Кузов + окраска</span>
+              </div>
+              <p>Восстановление передней части кузова, подгонка элементов и&nbsp;окраска с&nbsp;попаданием в&nbsp;заводской цвет.</p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="ba-frame work-media">
+              <img src="img/work-creta.jpg" alt="Hyundai Creta до и после кузовного ремонта передней части" width="1200" height="420">
+              <span class="ba-label ba-before">ДО</span>
+              <span class="ba-label ba-after">ПОСЛЕ</span>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3>Hyundai Creta</h3>
+                <span class="work-tag">Ремонт после ДТП</span>
+              </div>
+              <p>Комплексное восстановление передней части, замена и&nbsp;окраска навесных элементов, выставление зазоров.</p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="ba-frame work-media">
+              <img src="img/work-spacio.jpg" alt="Toyota Corolla Spacio до и после восстановления крыши и стоек" width="1200" height="420">
+              <span class="ba-label ba-before">ДО</span>
+              <span class="ba-label ba-after">ПОСЛЕ</span>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3>Toyota Corolla Spacio</h3>
+                <span class="work-tag">Стапель + геометрия</span>
+              </div>
+              <p>Сложное восстановление крыши, стоек и&nbsp;геометрии кузова после серьёзного повреждения с&nbsp;полной окраской.</p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="ba-frame work-media">
+              <img src="img/work-quarter.jpg" alt="Восстановление задней части и подготовка кузова в покрасочной камере" width="1200" height="420">
+              <span class="ba-label ba-before">ДО</span>
+              <span class="ba-label ba-after">В&nbsp;КАМЕРЕ</span>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3>Восстановление проёма и&nbsp;крыла</h3>
+                <span class="work-tag">Сварка + камера</span>
+              </div>
+              <p>Восстановление геометрии заднего проёма, рихтовка, маскировка и&nbsp;подготовка кузова в&nbsp;покрасочной камере.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="works-footer">
+          <p>В&nbsp;карточке MIN'ON SERVICE опубликовано <strong>174&nbsp;фотографии</strong> выполненных работ.</p>
+          <div class="works-links">
+            <a class="btn btn-outline" href="https://2gis.ru/novosibirsk/firm/70000001046646197" target="_blank" rel="noopener">Смотреть в&nbsp;2ГИС</a>
+            <a class="btn btn-outline" href="https://vk.ru/minon_service54" target="_blank" rel="noopener">Группа ВКонтакте</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVANTAGES -->
+    <section class="section section-white" id="advantages">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Почему выбирают нас</span>
+            <h2 class="section-title">Технология и&nbsp;оборудование без&nbsp;компромиссов</h2>
+          </div>
+          <p class="section-desc">Работаем аккуратно, прозрачно и&nbsp;на&nbsp;результат&nbsp;— чтобы восстановленный кузов выглядел и&nbsp;служил достойно.</p>
+        </div>
+
+        <div class="adv-grid">
+          <div class="adv-card">
+            <span class="adv-num">01</span>
+            <h3>Покраска в&nbsp;камере</h3>
+            <p>Окрашиваем на&nbsp;итальянском оборудовании с&nbsp;качественными материалами&nbsp;— ровный глянец и&nbsp;чистая поверхность без&nbsp;пыли.</p>
+          </div>
+
+          <div class="adv-card">
+            <span class="adv-num">02</span>
+            <h3>Стапель для&nbsp;сложных работ</h3>
+            <p>Точно восстанавливаем геометрию кузова и&nbsp;контрольные зазоры даже после серьёзных ДТП.</p>
+          </div>
+
+          <div class="adv-card">
+            <span class="adv-num">03</span>
+            <h3>Гарантия на&nbsp;покраску</h3>
+            <p>Соблюдаем все этапы подготовки металла, грунтовки, нанесения базы, лака и&nbsp;полировки.</p>
+          </div>
+
+          <div class="adv-card">
+            <span class="adv-num">04</span>
+            <h3>4.8 в&nbsp;2ГИС и&nbsp;живые отзывы</h3>
+            <p>24&nbsp;оценки автовладельцев Новосибирска и&nbsp;свежие отзывы (последний&nbsp;— 16.11.2026).</p>
+          </div>
+        </div>
+
+        <div class="dark-banner">
+          <div class="dark-banner-copy">
+            <span class="eyebrow eyebrow-amber">Быстрая предварительная оценка</span>
+            <h3>Не&nbsp;обязательно сразу ехать на&nbsp;осмотр&nbsp;— отправьте фото повреждений</h3>
+            <p>Пришлите снимки в&nbsp;Telegram или WhatsApp&nbsp;— мастер Павел подскажет перечень работ и&nbsp;предварительную стоимость.</p>
+          </div>
+          <div class="dark-banner-actions">
+            <a class="btn btn-primary btn-lg" href="https://t.me/PavelMinon" target="_blank" rel="noopener">Написать в&nbsp;Telegram</a>
+            <a class="btn btn-ghost-light btn-lg" href="https://wa.me/79930209495" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REQUEST & CONTACTS -->
+    <section class="section section-muted" id="request">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">Контакты и&nbsp;оценка</span>
+          <h2 class="section-title">Свяжитесь удобным способом или&nbsp;оставьте заявку</h2>
+          <p class="section-desc">Консультирует мастер Павел. Удобнее всего сразу приложить фото повреждений в&nbsp;мессенджер&nbsp;— так оценка будет точнее.</p>
+
+          <div class="messenger-grid">
+            <a class="msg-card" href="https://t.me/PavelMinon" target="_blank" rel="noopener">
+              <span class="msg-icon msg-tg" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 5L3 12l6 2 2 6 3.5-4.5L19 19l2-14z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="msg-text">
+                <strong>Telegram</strong>
+                <span>@PavelMinon</span>
+              </span>
+            </a>
+
+            <a class="msg-card" href="https://wa.me/79930209495" target="_blank" rel="noopener">
+              <span class="msg-icon msg-wa" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 20l1.4-4.2A8 8 0 1112 20a7.9 7.9 0 01-3.8-1L4 20z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="msg-text">
+                <strong>WhatsApp</strong>
+                <span>+7 993 020-94-95</span>
+              </span>
+            </a>
+
+            <a class="msg-card" href="tel:+79930209495">
+              <span class="msg-icon msg-tel" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="msg-text">
+                <strong>Позвонить</strong>
+                <span>+7 993 020-94-95 · Павел</span>
+              </span>
+            </a>
+
+            <a class="msg-card" href="https://vk.ru/minon_service54" target="_blank" rel="noopener">
+              <span class="msg-icon msg-vk" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 7h3l2.2 5.2c.6 1.2 1.2 1.8 1.8 1.8V7h2.5v3.6c1.5-.3 2.8-1.6 3.5-3.6h3c-.8 2.6-2.4 4.4-4 5.2 1.7.9 3.4 2.6 4.2 4.8h-3.1c-.8-1.9-2-3.2-3.6-3.5V17h-1.8C7.6 17 5.2 13.7 4 7z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="msg-text">
+                <strong>ВКонтакте</strong>
+                <span>vk.ru/minon_service54</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="address-box">
+            <div class="addr-row">
+              <span class="addr-label">Адрес</span>
+              <span class="addr-val">г.&nbsp;Новосибирск, ул.&nbsp;Демьяна Бедного,&nbsp;55&nbsp;к2, бокс&nbsp;5 (1&nbsp;этаж)</span>
+            </div>
+            <div class="addr-row">
+              <span class="addr-label">Метро</span>
+              <span class="addr-val">Маршала Покрышкина</span>
+            </div>
+            <div class="addr-row">
+              <span class="addr-label">Время работы</span>
+              <span class="addr-val">Открытие с&nbsp;10:00 (уточните запись по&nbsp;телефону)</span>
+            </div>
+            <div class="addr-row">
+              <span class="addr-label">Карта</span>
+              <a class="addr-link" href="https://2gis.ru/novosibirsk/firm/70000001046646197" target="_blank" rel="noopener">Открыть карточку в&nbsp;2ГИС&nbsp;(4.8 ★) →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Оставить заявку на&nbsp;расчёт</h3>
+          <p class="form-sub">Укажите телефон и&nbsp;интересующую услугу&nbsp;— перезвоним или напишем в&nbsp;удобный мессенджер.</p>
+
+          <form id="leadForm" novalidate>
+            <div class="field">
+              <label for="userName">Ваше имя</label>
+              <input id="userName" name="name" type="text" placeholder="Например, Алексей" autocomplete="name">
+            </div>
+
+            <div class="field">
+              <label for="userPhone">Телефон <span class="req">*</span></label>
+              <input id="userPhone" name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+              <span class="field-error" id="phoneError" hidden>Введите корректный номер телефона (11&nbsp;цифр).</span>
+            </div>
+
+            <div class="field">
+              <label for="userService">Что интересует</label>
+              <textarea id="userService" name="service" rows="3" placeholder="Например: покраска бампера и крыла, Toyota Camry"></textarea>
+            </div>
+
+            <button class="btn btn-primary btn-lg btn-block" type="submit">Отправить заявку</button>
+
+            <p class="form-note">Это демо-версия обновлённого сайта. Заявка проверяется локально без&nbsp;передачи данных на&nbsp;сторонние серверы.</p>
+          </form>
+
+          <div class="form-success" id="formSuccess" hidden role="status" aria-live="polite">
+            <div class="success-icon" aria-hidden="true">✓</div>
+            <h4>Заявка сформирована</h4>
+            <p id="successSummary">Мы подготовили ваш запрос. Для быстрой оценки по фото напишите Павлу напрямую:</p>
+            <div class="success-actions">
+              <a class="btn btn-primary btn-sm" href="https://t.me/PavelMinon" target="_blank" rel="noopener">Открыть Telegram</a>
+              <a class="btn btn-outline btn-sm" href="https://wa.me/79930209495" target="_blank" rel="noopener">Открыть WhatsApp</a>
+              <button class="btn btn-ghost btn-sm" type="button" id="resetFormBtn">Изменить</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#hero">
+          <span class="brand-mark brand-mark-inv" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="20" height="20" fill="none">
+              <path d="M7 24L12.5 11L18 19.5L23.5 11L29 24" stroke="#F2B430" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M7 28H29" stroke="#F2B430" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">MIN'ON SERVICE</span>
+            <span class="brand-sub">Кузовной ремонт и покраска · Новосибирск</span>
+          </span>
+        </a>
+        <p class="footer-copy">© 2026 MIN'ON SERVICE · ул. Демьяна Бедного, 55&nbsp;к2, бокс&nbsp;5</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#services">Услуги</a>
+        <a href="#works">Примеры работ</a>
+        <a href="#advantages">О&nbsp;сервисе</a>
+        <a href="https://2gis.ru/novosibirsk/firm/70000001046646197" target="_blank" rel="noopener">2ГИС</a>
+        <a href="https://vk.ru/minon_service54" target="_blank" rel="noopener">ВКонтакте</a>
+        <a href="https://t.me/PavelMinon" target="_blank" rel="noopener">Telegram</a>
+      </div>
+
+      <div class="footer-phone">
+        <a href="tel:+79930209495">+7 993 020-94-95</a>
+        <span>Павел · м.&nbsp;Маршала Покрышкина</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
