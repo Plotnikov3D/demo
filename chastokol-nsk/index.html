@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Частокол — заборы, ворота и металлообработка в Новосибирске</title>
+  <meta name="description" content="Производственная компания ООО «ЧАСТОКОЛ» в Новосибирске с 2016 года. Заборы и ограждения, ворота и калитки, лазерная резка металла ЧПУ, гибка труб, сварочные работы и WorkOut-оборудование." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B4978'/%3E%3Cpath d='M7 24V11l3-3 3 3v13M13 24V10l3-3 3 3v14M19 24V11l3-3 3 3v13' stroke='%23FFFFFF' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M5 19h22' stroke='%2393C5FD' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Частокол — на главную">
+        <svg class="brand__mark" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#1B4978" />
+          <path d="M7.5 24V11.5L10.5 8.5L13.5 11.5V24M13.5 24V10L16.5 7L19.5 10V24M19.5 24V11.5L22.5 8.5L25.5 11.5V24" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M5.5 19H26.5" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <span class="brand__text">
+          <strong class="brand__name">ЧАСТОКОЛ</strong>
+          <span class="brand__sub">Производственная компания</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Основная навигация">
+        <a href="#catalog" class="nav__link">Продукция</a>
+        <a href="#equipment" class="nav__link">Цены и&nbsp;цех</a>
+        <a href="#works" class="nav__link">Работы</a>
+        <a href="#request" class="nav__link">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+79237330363" class="header__phone">+7 (923) 733-03-63</a>
+        <a href="#request" class="btn btn--primary btn--sm header__cta">Расчёт стоимости</a>
+        <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu__inner">
+        <a href="#catalog" class="mobile-menu__link">Продукция</a>
+        <a href="#equipment" class="mobile-menu__link">Цены и станочный парк</a>
+        <a href="#works" class="mobile-menu__link">Выполненные работы</a>
+        <a href="#request" class="mobile-menu__link">Контакты и заявка</a>
+        <a href="tel:+79237330363" class="mobile-menu__phone">+7 (923) 733-03-63</a>
+        <a href="https://max.ru/u/f9LHodD0cOLOucsgfKiTorBYvblbsI9H4300FOcV2S0EbYKvqhSTizaV9gM" class="btn btn--primary" target="_blank" rel="noopener">Написать в MAX</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow">
+            <span class="dot"></span>
+            <span>Новосибирск &middot; ООО &laquo;ЧАСТОКОЛ&raquo; &middot; с&nbsp;2016&nbsp;года</span>
+          </div>
+
+          <h1 class="hero__title">
+            Заборы, ворота и&nbsp;металлообработка в&nbsp;Новосибирске
+          </h1>
+
+          <p class="hero__lead">
+            Собственный цех на&nbsp;ул.&nbsp;Трикотажной: лазерная резка ЧПУ, полуавтоматическая гибка труб, сварка и&nbsp;монтаж ограждений под&nbsp;ключ с&nbsp;гарантией качества.
+          </p>
+
+          <div class="hero__buttons">
+            <a href="#request" class="btn btn--primary">Запросить расчёт</a>
+            <a href="#catalog" class="btn btn--outline">Каталог и&nbsp;цены</a>
+          </div>
+
+          <div class="hero__stats" role="list" aria-label="Ключевые факты о компании">
+            <div class="stat" role="listitem">
+              <strong class="stat__val">с 2016</strong>
+              <span class="stat__lbl">Собственное производство</span>
+            </div>
+            <div class="stat" role="listitem">
+              <strong class="stat__val">4.5 / 5</strong>
+              <span class="stat__lbl">Рейтинг в 2ГИС &middot; 41 отзыв</span>
+            </div>
+            <div class="stat" role="listitem">
+              <strong class="stat__val">до 14 мм</strong>
+              <span class="stat__lbl">Лазерная резка стали ЧПУ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__frame">
+            <img src="img/hero.jpg" alt="Секционный забор и металлические ворота производства ООО Частокол в Новосибирске" width="1440" height="960" />
+            <div class="hero__caption">
+              <div>
+                <strong>ул. Трикотажная, 52/10 к11</strong>
+                <span>Пн–Пт 8:00–17:00 &middot; Сб–Вс по записи</span>
+              </div>
+              <span class="hero__chip">Розница и опт</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CATALOG (6 directions) -->
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="section__kicker">Продукция и услуги</p>
+            <h2 class="section__title">6&nbsp;направлений собственного производства</h2>
+          </div>
+          <p class="section__desc">
+            Изготавливаем по&nbsp;стандартным типоразмерам и&nbsp;индивидуальным чертежам. Окрашиваем в&nbsp;цвет по&nbsp;каталогу RAL.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card__img-wrap">
+              <img src="img/cat-fences.jpg" alt="Забор из профлиста с кирпичными столбами" width="960" height="640" />
+              <span class="card__tag">Под ключ</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Заборы и ограждения</h3>
+              <p class="card__text">Профлист, евроштакетник (в том числе шахматка), 3D/2D-секции, сварные ограждения СО-1–СО-3 и «КРЕСТ». Бетонирование столбов М-200.</p>
+              <div class="card__specs">
+                <span>Профлист с монтажом</span><strong>от 2 356 ₽/п.м.</strong>
+                <span>3D-ограждение</span><strong>от 934 ₽/п.м.</strong>
+              </div>
+              <div class="card__foot">
+                <span class="card__price">от 934 ₽ / пог.&nbsp;м.</span>
+                <button type="button" class="btn btn--outline btn--sm js-pick" data-item="Заборы и ограждения (профлист / евроштакетник / 3D / сварной)">Запросить расчёт</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img-wrap">
+              <img src="img/cat-gates.jpg" alt="Распашные металлические ворота с установкой" width="960" height="640" />
+              <span class="card__tag">С установкой</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Входные группы (ворота, калитки)</h3>
+              <p class="card__text">Распашные ворота и калитки из профлиста, евроштакетника, 3D-сетки или каркас под индивидуальное заполнение. Бетонирование столбов на 1–1,5 м.</p>
+              <div class="card__specs">
+                <span>Ворота Эконом / Стандарт</span><strong>от 14 741 ₽</strong>
+                <span>Калитка (евроштакетник)</span><strong>от 7 625 ₽</strong>
+              </div>
+              <div class="card__foot">
+                <span class="card__price">от 7 625 ₽</span>
+                <button type="button" class="btn btn--outline btn--sm js-pick" data-item="Входные группы: распашные ворота / калитка">Запросить расчёт</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img-wrap card__img-wrap--contain">
+              <img src="img/cat-laser.jpg" alt="Станок лазерной резки металла с ЧПУ" width="960" height="640" />
+              <span class="card__tag">ЧПУ</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Лазерная резка металла</h3>
+              <p class="card__text">Высокоточный раскрой листового металла на станке с ЧПУ: минимальные отходы, чистая кромка, серийные и штучные партии по вашим файлам.</p>
+              <div class="card__specs">
+                <span>Углеродистая сталь</span><strong>до 14 мм</strong>
+                <span>Нержавейка / алюминий</span><strong>до 5 / 3 мм</strong>
+              </div>
+              <div class="card__foot">
+                <span class="card__price">от 12 ₽ / пог.&nbsp;м.</span>
+                <button type="button" class="btn btn--outline btn--sm js-pick" data-item="Лазерная резка металла ЧПУ">Рассчитать резку</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img-wrap">
+              <img src="img/cat-bending.jpg" alt="Гнутые стальные трубы производства Частокол" width="960" height="640" />
+              <span class="card__tag">Полуавтомат</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Услуги трубогиба и профилегиба</h3>
+              <p class="card__text">Холодная гибка круглых, профильных и нержавеющих труб (угол 0–180°, повторяемость ±0,5°). Прокатка колец, полуколец и дуг на профилегибе.</p>
+              <div class="card__specs">
+                <span>Круглая труба</span><strong>до Ø 60×4,0 мм</strong>
+                <span>Профилегиб (кольца, дуги)</span><strong>от 870 ₽ / гиб</strong>
+              </div>
+              <div class="card__foot">
+                <span class="card__price">от 225 ₽ / гиб</span>
+                <button type="button" class="btn btn--outline btn--sm js-pick" data-item="Услуги трубогиба / профилегиба">Рассчитать гибку</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img-wrap">
+              <img src="img/cat-welding.jpg" alt="Сварочные работы в заводских условиях ООО Частокол" width="960" height="640" />
+              <span class="card__tag">2 поста</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Сварочные работы и конструкции</h3>
+              <p class="card__text">Изготовление металлоконструкций и серийных каркасов в заводских условиях: навесы, козырьки, лестницы, перила, ограждения и детали по ТЗ.</p>
+              <div class="card__specs">
+                <span>Сварочные работы</span><strong>от 11 ₽ / см</strong>
+                <span>Порошковая окраска RAL</span><strong>от 320 ₽ / м²</strong>
+              </div>
+              <div class="card__foot">
+                <span class="card__price">от 11 ₽ / см</span>
+                <button type="button" class="btn btn--outline btn--sm js-pick" data-item="Сварочные работы и изготовление металлоконструкций">Заказать расчёт</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img-wrap">
+              <img src="img/cat-workout.jpg" alt="Уличное спортивное WorkOut оборудование" width="960" height="640" />
+              <span class="card__tag">Сертифицировано</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">WorkOut-оборудование</h3>
+              <p class="card__text">Уличные спортивные снаряды и комплексы (серия ТБ-001 — ТБ-026): турники, брусья, рукоходы, шведские стенки, скамьи для пресса под двор и парк.</p>
+              <div class="card__specs">
+                <span>Турник классический ТБ-001</span><strong>11 227 ₽</strong>
+                <span>Спорткомплексы</span><strong>до 124 503 ₽</strong>
+              </div>
+              <div class="card__foot">
+                <span class="card__price">от 11 227 ₽</span>
+                <button type="button" class="btn btn--outline btn--sm js-pick" data-item="WorkOut-оборудование / спортивный комплекс">Подобрать комплекс</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EQUIPMENT, OPEN PRICES & DISCOUNTS -->
+    <section id="equipment" class="section section--alt">
+      <div class="container split">
+        <div class="split__left">
+          <p class="section__kicker">О производстве</p>
+          <h2 class="section__title">Открытый прайс цеха и&nbsp;собственный парк станков</h2>
+          <p class="section__text">
+            Работаем с&nbsp;2016&nbsp;года в&nbsp;Новосибирске. Выпускаем розничные и&nbsp;оптовые партии, разрабатываем чертежи по&nbsp;заданию заказчика и&nbsp;контролируем качество на&nbsp;каждом посту.
+          </p>
+
+          <div class="about-photo">
+            <img src="img/about.jpg" alt="Готовый секционный забор и входная группа у кирпичного дома" width="1200" height="800" />
+          </div>
+
+          <div class="promos" aria-label="Действующие условия скидок">
+            <div class="promo">
+              <span class="promo__badge">&minus;3%</span>
+              <div>
+                <strong>За сэкономленное время</strong>
+                <span>Договор и предоплата за 48 ч после КП</span>
+              </div>
+            </div>
+            <div class="promo">
+              <span class="promo__badge">&minus;2%</span>
+              <div>
+                <strong>Спасибо за доверие</strong>
+                <span>При 100% оплате по договору</span>
+              </div>
+            </div>
+            <div class="promo">
+              <span class="promo__badge">&minus;3%</span>
+              <div>
+                <strong>Скидка от объёма</strong>
+                <span>При заказе от 280 000 ₽</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split__right">
+          <div class="price-panel">
+            <div class="price-panel__head">
+              <h3>Базовые расценки металлообработки</h3>
+              <span>Ориентировочно &middot; точный расчёт по&nbsp;чертежу</span>
+            </div>
+
+            <div class="price-table-wrap">
+              <table class="price-table">
+                <thead>
+                  <tr>
+                    <th>Оборудование / операция</th>
+                    <th>Параметры</th>
+                    <th class="ta-right">Цена</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Лазерная резка ЧПУ</td>
+                    <td>Сталь до 14 мм, нержавейка до 5 мм, алюминий до 3 мм</td>
+                    <td class="ta-right nowrap"><strong>от 12 ₽</strong>/п.м.</td>
+                  </tr>
+                  <tr>
+                    <td>Трубогиб (полуавтомат)</td>
+                    <td>Труба до Ø 60×4,0 мм, угол 0–180°, точность ±0,5°</td>
+                    <td class="ta-right nowrap"><strong>от 225 ₽</strong>/гиб</td>
+                  </tr>
+                  <tr>
+                    <td>Профилегиб (полуавтомат)</td>
+                    <td>До 40×40×2,5 мм, кольца, полукольца, дуги</td>
+                    <td class="ta-right nowrap"><strong>от 870 ₽</strong>/гиб</td>
+                  </tr>
+                  <tr>
+                    <td>Ленточнопильный станок</td>
+                    <td>Рез трубы до 200×200 мм, угол 0–45°</td>
+                    <td class="ta-right nowrap"><strong>от 24 ₽</strong>/рез</td>
+                  </tr>
+                  <tr>
+                    <td>Сверлильный станок</td>
+                    <td>Отверстия до Ø 25 мм</td>
+                    <td class="ta-right nowrap"><strong>от 17 ₽</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Сварочные работы</td>
+                    <td>2 профессиональных поста, полуавтомат</td>
+                    <td class="ta-right nowrap"><strong>от 11 ₽</strong>/см</td>
+                  </tr>
+                  <tr>
+                    <td>Порошково-полимерная окраска</td>
+                    <td>По каталогу RAL</td>
+                    <td class="ta-right nowrap"><strong>от 320 ₽</strong>/м²</td>
+                  </tr>
+                  <tr>
+                    <td>Разработка чертежей</td>
+                    <td>Конструкторская документация по ТЗ</td>
+                    <td class="ta-right nowrap"><strong>от 700 ₽</strong>/час</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="price-panel__note">
+              <span><strong>Гибка труб (включая НДС 20%):</strong> 1–5 гибов — 570 ₽, 16–30 гибов — 470 ₽, 51–150 гибов — 350 ₽, 351–500 гибов — 225 ₽.</span>
+              <button type="button" class="btn btn--primary btn--sm js-pick" data-item="Металлообработка по чертежу (резка / гибка / сварка / окраска)">Отправить чертёж</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. REALIZED WORKS -->
+    <section id="works" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="section__kicker">Портфолио</p>
+            <h2 class="section__title">Выполненные объекты и&nbsp;партии с&nbsp;производства</h2>
+          </div>
+          <a href="https://2gis.ru/novosibirsk/firm/70000001032518305" class="link-pill" target="_blank" rel="noopener">
+            <span>4.5 ★ в 2ГИС &middot; 157 фото</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <div class="works-grid">
+          <figure class="work">
+            <div class="work__img-wrap">
+              <img src="img/work-krest.jpg" alt="Пешеходное ограждение КРЕСТ и автомобиль ООО Частокол" width="960" height="640" />
+            </div>
+            <figcaption class="work__cap">
+              <span class="work__cat">Городская среда</span>
+              <strong class="work__title">Пешеходные ограждения &laquo;КРЕСТ&raquo;</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="work">
+            <div class="work__img-wrap">
+              <img src="img/work-shtaket.jpg" alt="Ограждение из евроштакетника в коричневом цвете RAL" width="960" height="640" />
+            </div>
+            <figcaption class="work__cap">
+              <span class="work__cat">Заборы под ключ</span>
+              <strong class="work__title">Ограждение из евроштакетника</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="work">
+            <div class="work__img-wrap">
+              <img src="img/work-canopy.jpg" alt="Серия арочных входных козырьков из металла и поликарбоната" width="960" height="640" />
+            </div>
+            <figcaption class="work__cap">
+              <span class="work__cat">Металлоконструкции</span>
+              <strong class="work__title">Арочные козырьки и навесы</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="work">
+            <div class="work__img-wrap">
+              <img src="img/work-stairs.jpg" alt="Наружная металлическая лестница с ограждениями" width="960" height="640" />
+            </div>
+            <figcaption class="work__cap">
+              <span class="work__cat">Лестницы и перила</span>
+              <strong class="work__title">Наружная пожарная и входная лестница</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="work">
+            <div class="work__img-wrap">
+              <img src="img/work-3d.jpg" alt="Сварное 3D-ограждение на объекте" width="960" height="640" />
+            </div>
+            <figcaption class="work__cap">
+              <span class="work__cat">Ограждения</span>
+              <strong class="work__title">3D-секции для жилых и промплощадок</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="work">
+            <div class="work__img-wrap">
+              <img src="img/work-rolls.jpg" alt="Серийная партия гнутых стальных деталей на поддоне" width="960" height="640" />
+            </div>
+            <figcaption class="work__cap">
+              <span class="work__cat">Серийный заказ</span>
+              <strong class="work__title">Холодная гибка и полукольца партией</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. REQUEST & CONTACTS -->
+    <section id="request" class="section section--alt">
+      <div class="container request-grid">
+        <div class="contacts-col">
+          <p class="section__kicker">Контакты и заявка</p>
+          <h2 class="section__title">Рассчитаем стоимость по&nbsp;размерам или&nbsp;чертежу</h2>
+          <p class="section__text">
+            Отправьте задачу через форму, по&nbsp;почте или&nbsp;в&nbsp;мессенджер — свяжемся в&nbsp;рабочее время и&nbsp;подготовим расчёт.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <span class="contact-item__label">Телефон</span>
+              <a href="tel:+79237330363" class="contact-item__val contact-item__val--lg">+7 (923) 733-03-63</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__label">Электронная почта</span>
+              <a href="mailto:info@chastokol-nsk.ru" class="contact-item__val">info@chastokol-nsk.ru</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__label">Производство и офис</span>
+              <span class="contact-item__val">г.&nbsp;Новосибирск, ул.&nbsp;Трикотажная, 52/10 к11</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__label">Режим работы</span>
+              <span class="contact-item__val">Пн–Пт: 8:00–17:00 &middot; Сб–Вс: по&nbsp;записи</span>
+            </div>
+          </div>
+
+          <div class="messenger-row">
+            <a href="https://max.ru/u/f9LHodD0cOLOucsgfKiTorBYvblbsI9H4300FOcV2S0EbYKvqhSTizaV9gM" class="msg-btn msg-btn--max" target="_blank" rel="noopener">
+              Написать в MAX
+            </a>
+            <a href="https://vk.ru/chastokolnsk" class="msg-btn" target="_blank" rel="noopener">
+              ВКонтакте
+            </a>
+            <a href="https://2gis.ru/novosibirsk/firm/70000001032518305" class="msg-btn" target="_blank" rel="noopener">
+              Мы в 2ГИС
+            </a>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3 class="form-card__title">Оставить заявку</h3>
+          <p class="form-card__sub">Оставьте телефон — менеджер уточнит параметры и&nbsp;подготовит смету.</p>
+
+          <form id="requestForm" novalidate>
+            <div class="field">
+              <label for="userName">Ваше имя</label>
+              <input id="userName" name="name" type="text" placeholder="Например, Алексей" autocomplete="name" />
+            </div>
+
+            <div class="field">
+              <label for="userPhone">Телефон <span class="req">*</span></label>
+              <input id="userPhone" name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required />
+              <span class="field__err" id="phoneErr" role="alert"></span>
+            </div>
+
+            <div class="field">
+              <label for="userItem">Что интересует</label>
+              <textarea id="userItem" name="item" rows="3" placeholder="Например: забор из профлиста 40 м с воротами, либо гибка трубы 40×20"></textarea>
+            </div>
+
+            <label class="check">
+              <input type="checkbox" id="consentCheck" checked />
+              <span>Согласен на&nbsp;обработку персональных данных (152-ФЗ)</span>
+            </label>
+            <span class="field__err" id="consentErr" role="alert"></span>
+
+            <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+              <strong>Заявка принята</strong>
+              <p id="formSuccessText"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <div class="footer__brand">
+          <strong>ООО &laquo;ЧАСТОКОЛ&raquo;</strong>
+          <span>Производственная компания, с&nbsp;2016&nbsp;года</span>
+        </div>
+        <p class="footer__meta">
+          ИНН 5402037507 &middot; КПП 540201001 &middot; ОГРН 1175476110589<br />
+          Фактический адрес: г.&nbsp;Новосибирск, ул.&nbsp;Трикотажная, 52/10 к11<br />
+          Юридический адрес: 630047, г.&nbsp;Новосибирск, ул.&nbsp;Кузьмы Минина, 9/1 кв.&nbsp;35
+        </p>
+      </div>
+
+      <div class="footer__nav">
+        <a href="#catalog">Продукция</a>
+        <a href="#equipment">Цены и цех</a>
+        <a href="#works">Работы</a>
+        <a href="#request">Контакты</a>
+      </div>
+
+      <div class="footer__contacts">
+        <a href="tel:+79237330363" class="footer__phone">+7 (923) 733-03-63</a>
+        <a href="mailto:info@chastokol-nsk.ru" class="footer__email">info@chastokol-nsk.ru</a>
+        <div class="footer__copy">&copy; ООО &laquo;ЧАСТОКОЛ&raquo;, 2016–2026</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

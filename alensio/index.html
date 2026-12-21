@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Аленсио — Офисные кресла, стулья и мебель от производителя</title>
+  <meta name="description" content="Мебельная фабрика «Аленсио»: более 100 моделей офисных кресел, стульев, диванов и мебели для кафе от производителя. Оптовые и розничные партии в Новосибирске, Москве и с доставкой по России." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%238B2F35'/%3E%3Cpath d='M32 14L48 50H40.5L36.8 41.2H27.2L23.5 50H16L32 14ZM34.5 35L32 28.4L29.5 35H34.5Z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="Аленсио — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3.5L20 20.5H16.3L14.5 16.4H9.5L7.7 20.5H4L12 3.5Z" fill="currentColor"/>
+            <path d="M10.8 13.1H13.2L12 10.1L10.8 13.1Z" fill="#8B2F35"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Аленсио</span>
+          <span class="brand-sub">Мебельная фабрика</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#production">Производство</a>
+        <a href="#advantages">Условия B2B</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+73833090909">
+          <span class="header-phone-label">Новосибирск</span>
+          <span class="header-phone-num">8 (383) 309-09-09</span>
+        </a>
+        <a class="btn btn-primary btn-sm" href="#request">Запросить прайс</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#catalog" class="mobile-link">Каталог моделей</a>
+        <a href="#production" class="mobile-link">Производство и&nbsp;материалы</a>
+        <a href="#advantages" class="mobile-link">Условия для&nbsp;опта</a>
+        <a href="#contacts" class="mobile-link">Контакты и&nbsp;адреса</a>
+        <div class="mobile-phones">
+          <a href="tel:+73833090909">8 (383) 309-09-09 <span>Новосибирск</span></a>
+          <a href="tel:88006004999">8 (800) 600-49-99 <span>Бесплатно по РФ</span></a>
+          <a href="tel:+79777777754">8 (977) 777-77-54 <span>Москва</span></a>
+        </div>
+        <a class="btn btn-primary btn-block" href="#request">Запросить оптовый прайс</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Новосибирск · Москва · Доставка по&nbsp;РФ</span>
+          </div>
+
+          <h1 class="hero-title">
+            Офисные кресла и&nbsp;стулья от&nbsp;производителя
+          </h1>
+
+          <p class="hero-lead">
+            Более 100 моделей для&nbsp;офисов, деловых центров, кафе и&nbsp;учебных заведений.
+            Собственное производство полного цикла, сертификаты соответствия и&nbsp;три уровня цен&nbsp;—
+            розница, опт и&nbsp;крупный опт.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#catalog">Смотреть каталог</a>
+            <a class="btn btn-outline" href="#request">Получить прайс-лист</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <div class="metric-val">100+</div>
+              <div class="metric-lbl">моделей кресел и&nbsp;стульев</div>
+            </div>
+            <div class="metric">
+              <div class="metric-val">3 цены</div>
+              <div class="metric-lbl">розница, опт и&nbsp;крупный опт</div>
+            </div>
+            <div class="metric">
+              <div class="metric-val">4.7 <span class="metric-star" aria-hidden="true">★</span></div>
+              <div class="metric-lbl">рейтинг в&nbsp;2ГИС (136 оценок)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="img/hero-office.jpg" alt="Современный офис с эргономичными креслами и столом переговоров" width="1200" height="900" decoding="sync" />
+          </div>
+          <div class="hero-badge">
+            <div class="hero-badge-title">Полный цикл на&nbsp;фабрике</div>
+            <div class="hero-badge-text">Станки с&nbsp;ЧПУ, дерево- и&nbsp;металлообработка, литьё пластика и&nbsp;швейный цех</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section class="section catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Актуальный каталог</p>
+            <h2 class="section-title">Популярные модели с&nbsp;прямой ценой фабрики</h2>
+          </div>
+          <p class="section-desc">
+            Для&nbsp;каждой позиции действуют три колонки стоимости. Нажмите «Запросить расчёт»,
+            чтобы получить предложение под&nbsp;ваш объём и&nbsp;выбрать обивку.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Фильтр категорий">
+          <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">Все модели</button>
+          <button class="filter-btn" type="button" data-filter="executive" role="tab" aria-selected="false">Руководителям</button>
+          <button class="filter-btn" type="button" data-filter="operator" role="tab" aria-selected="false">Операторские</button>
+          <button class="filter-btn" type="button" data-filter="chairs" role="tab" aria-selected="false">Стулья и&nbsp;диваны</button>
+          <button class="filter-btn" type="button" data-filter="horeca" role="tab" aria-selected="false">Для&nbsp;бара и&nbsp;кафе</button>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-category="executive">
+            <div class="product-media">
+              <span class="product-tag">Руководителям</span>
+              <img src="img/fortuna-5.png" alt="Кресло Фортуна 5(6)" width="609" height="1000" decoding="sync" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Кресло Фортуна 5(6)</h3>
+              <p class="product-meta">Высокая спинка, мягкие накладки, хромированное пятилучье</p>
+              <div class="product-price-block">
+                <div class="price-main">от 7 010 ₽</div>
+                <div class="price-sub">опт 7 590 ₽ · розница 9 600 ₽</div>
+              </div>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-item="Кресло Фортуна 5(6) (крупный опт от 7 010 ₽)">Запросить расчёт</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="executive">
+            <div class="product-media">
+              <span class="product-tag">Руководителям</span>
+              <img class="is-jpg" src="img/elegant-l2.jpg" alt="Кресло Элегант L2" width="1000" height="1000" decoding="sync" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Кресло Элегант L2</h3>
+              <p class="product-meta">Дышащая сетка, светлый корпус, хромированное основание</p>
+              <div class="product-price-block">
+                <div class="price-main">от 5 640 ₽</div>
+                <div class="price-sub">опт 6 210 ₽ · розница 8 050 ₽</div>
+              </div>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-item="Кресло Элегант L2 (крупный опт от 5 640 ₽)">Запросить расчёт</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="executive">
+            <div class="product-media">
+              <span class="product-tag">Руководителям</span>
+              <img class="is-jpg" src="img/ruk-fortuna-4n.jpg" alt="Кресло Фортуна 4 Н" width="1000" height="1000" decoding="sync" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Кресло Фортуна 4&nbsp;Н</h3>
+              <p class="product-meta">Компактная эргономичная спинка, тёмная обивка, хром-база</p>
+              <div class="product-price-block">
+                <div class="price-main">от 5 580 ₽</div>
+                <div class="price-sub">опт 6 010 ₽ · розница 7 500 ₽</div>
+              </div>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-item="Кресло Фортуна 4 Н (крупный опт от 5 580 ₽)">Запросить расчёт</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="operator">
+            <div class="product-media">
+              <span class="product-tag">Операторские</span>
+              <img src="img/varna-white.png" alt="Кресло Варна пластик белый" width="620" height="1000" decoding="sync" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Кресло Варна (пластик белый)</h3>
+              <p class="product-meta">Тёплая износостойкая сетка, белый каркас, газлифт</p>
+              <div class="product-price-block">
+                <div class="price-main">от 4 930 ₽</div>
+                <div class="price-sub">опт 5 230 ₽ · розница 6 450 ₽</div>
+              </div>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-item="Кресло Варна пластик белый (крупный опт от 4 930 ₽)">Запросить расчёт</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="operator">
+            <div class="product-media">
+              <span class="product-tag">Операторские</span>
+              <img src="img/premier-5n.png" alt="Кресло Премьер 5Н" width="750" height="1000" decoding="sync" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Кресло Премьер 5Н</h3>
+              <p class="product-meta">Мягкое сиденье с&nbsp;поддержкой спины, подлокотники, хром-база</p>
+              <div class="product-price-block">
+                <div class="price-main">от 4 480 ₽</div>
+                <div class="price-sub">опт 4 780 ₽ · розница 6 350 ₽</div>
+              </div>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-item="Кресло Премьер 5Н (крупный опт от 4 480 ₽)">Запросить расчёт</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="chairs">
+            <div class="product-media">
+              <span class="product-tag">Офисные диваны</span>
+              <img src="img/divan-econom.png" alt="Диван Фортуна 5/20 Эконом двухместный" width="1178" height="1000" decoding="sync" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Диван Фортуна 5/20 Эконом</h3>
+              <p class="product-meta">Двухместный для&nbsp;переговорных и&nbsp;зон ожидания, металлокаркас</p>
+              <div class="product-price-block">
+                <div class="price-main">от 6 850 ₽</div>
+                <div class="price-sub">опт 7 290 ₽ · розница 9 100 ₽</div>
+              </div>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-item="Диван Фортуна 5/20 Эконом 2-местный (крупный опт от 6 850 ₽)">Запросить расчёт</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="chairs">
+            <div class="product-media">
+              <span class="product-tag">Конференц-стулья</span>
+              <img class="is-jpg" src="img/persona-2-izo2.jpg" alt="Стул Персона 2 (ИЗО 2)" width="1000" height="1000" decoding="sync" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Стул Персона 2 (ИЗО&nbsp;2)</h3>
+              <p class="product-meta">Матовый металлокаркас, подлокотники, для&nbsp;переговорных и&nbsp;залов</p>
+              <div class="product-price-block">
+                <div class="price-main">от 1 610 ₽</div>
+                <div class="price-sub">опт 1 730 ₽ · розница 2 350 ₽</div>
+              </div>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-item="Стул Персона 2 (ИЗО 2) (крупный опт от 1 610 ₽)">Запросить расчёт</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="chairs">
+            <div class="product-media">
+              <span class="product-tag">Стулья посетителя</span>
+              <img class="is-jpg" src="img/persona-4-n.jpg" alt="Стул Персона 4 (Н)" width="482" height="768" decoding="sync" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Стул Персона 4 (Н)</h3>
+              <p class="product-meta">Графитовая тканевая обивка, чёрный каркас, для&nbsp;офисов и&nbsp;школ</p>
+              <div class="product-price-block">
+                <div class="price-main">от 1 210 ₽</div>
+                <div class="price-sub">опт 1 280 ₽ · розница 1 850 ₽</div>
+              </div>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-item="Стул Персона 4 (Н) (крупный опт от 1 210 ₽)">Запросить расчёт</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="horeca">
+            <div class="product-media">
+              <span class="product-tag">Для&nbsp;бара и&nbsp;кафе</span>
+              <img class="is-jpg" src="img/bar-n38-black.jpg" alt="Барный стул N-38 чёрный" width="624" height="999" decoding="sync" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Барный стул N-38 (чёрный)</h3>
+              <p class="product-meta">Экокожа, регулировка высоты, хромированная опора с&nbsp;подножкой</p>
+              <div class="product-price-block">
+                <div class="price-main">от 2 670 ₽</div>
+                <div class="price-sub">опт 2 890 ₽ · розница 3 500 ₽</div>
+              </div>
+              <button class="btn btn-outline btn-block js-pick" type="button" data-item="Барный стул N-38 черный (крупный опт от 2 670 ₽)">Запросить расчёт</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="extra-cats">
+          <div class="extra-cats-title">Также производим и&nbsp;поставляем:</div>
+          <div class="extra-cats-list">
+            <button type="button" class="cat-chip js-pick" data-item="Школьная мебель (парты и стулья)">Школьная мебель</button>
+            <button type="button" class="cat-chip js-pick" data-item="Детские кресла и стулья">Детские кресла и&nbsp;стулья</button>
+            <button type="button" class="cat-chip js-pick" data-item="Обеденные столы и стулья">Обеденные столы и&nbsp;стулья</button>
+            <button type="button" class="cat-chip js-pick" data-item="Мебель для кафе">Мебель для&nbsp;кафе</button>
+            <button type="button" class="cat-chip js-pick" data-item="Вешало">Вешало</button>
+            <button type="button" class="cat-chip js-pick" data-item="Комплектующие для кресел и стульев">Комплектующие</button>
+            <button type="button" class="cat-chip js-pick" data-item="Образцы тканей и материалов">Образцы тканей</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTION & MATERIALS -->
+    <section class="section production-section" id="production">
+      <div class="container split-layout">
+        <div class="split-media">
+          <img src="img/fabric-swatches.jpg" alt="Палитра обивочных тканей, экокожи и материалов каркаса" width="1200" height="900" decoding="sync" />
+        </div>
+
+        <div class="split-copy">
+          <p class="section-kicker">Производство и&nbsp;материалы</p>
+          <h2 class="section-title">Полный цикл на&nbsp;собственных цехах без&nbsp;посредников</h2>
+          <p class="section-desc">
+            Мы контролируем каждый этап&nbsp;— от&nbsp;закупки сырья у&nbsp;проверенных поставщиков
+            до&nbsp;финальной сборки и&nbsp;отгрузки. Широкая палитра обивок позволяет подобрать
+            решение под&nbsp;любой интерьер и&nbsp;корпоративный стиль.
+          </p>
+
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feature-num">01</div>
+              <div>
+                <h3 class="feature-title">Четыре профильных цеха и&nbsp;ЧПУ</h3>
+                <p class="feature-text">Швейный, дерево- и&nbsp;металлообрабатывающий цеха, а&nbsp;также собственное литьё пластиковых комплектующих.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-num">02</div>
+              <div>
+                <h3 class="feature-title">Сертификаты и&nbsp;декларации</h3>
+                <p class="feature-text">Вся продукция имеет необходимые сертификаты и&nbsp;декларации соответствия для&nbsp;коммерческих и&nbsp;госзакупок.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-num">03</div>
+              <div>
+                <h3 class="feature-title">Мебель и&nbsp;комплектующие</h3>
+                <p class="feature-text">Помимо готовых кресел и&nbsp;стульев, всегда можно заказать запасные узлы и&nbsp;подобрать материалы обивки.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B2B ADVANTAGES -->
+    <section class="section advantages-section" id="advantages">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Почему выбирают «Аленсио»</p>
+            <h2 class="section-title">Выгодно для&nbsp;розницы, бизнеса и&nbsp;оптовых партнёров</h2>
+          </div>
+        </div>
+
+        <div class="adv-grid">
+          <div class="adv-card">
+            <div class="adv-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            </div>
+            <h3>Три ценовых уровня</h3>
+            <p>Открытые цены для&nbsp;розницы, опта и&nbsp;крупного опта. Для&nbsp;больших партий рассчитываем максимальную скидку индивидуально.</p>
+          </div>
+
+          <div class="adv-card">
+            <div class="adv-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <h3>Без&nbsp;наценок посредников</h3>
+            <p>Прямые поставки сырья и&nbsp;отсутствие лишней дилерской цепочки позволяют удерживать доступную стоимость от&nbsp;фабрики.</p>
+          </div>
+
+          <div class="adv-card">
+            <div class="adv-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3>Офисы в&nbsp;Новосибирске и&nbsp;Москве</h3>
+            <p>Работаем с&nbsp;клиентами из&nbsp;Новосибирска, Москвы и&nbsp;других регионов России&nbsp;— оперативно формируем заказы и&nbsp;доставку.</p>
+          </div>
+
+          <div class="adv-card">
+            <div class="adv-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Проверенная репутация</h3>
+            <p>Салон фабрики стабильно получает высокие оценки покупателей&nbsp;— средний рейтинг <strong>4.7</strong> по&nbsp;136 отзывам.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REQUEST & CONTACTS -->
+    <section class="section request-section" id="request">
+      <div class="container request-grid">
+        <div class="contacts-panel" id="contacts">
+          <p class="section-kicker">Контакты и&nbsp;представительства</p>
+          <h2 class="section-title">Свяжитесь напрямую с&nbsp;отделом продаж</h2>
+          <p class="contacts-lead">
+            Поможем подобрать модели по&nbsp;бюджету и&nbsp;обивке, вышлем актуальный прайс-лист
+            и&nbsp;рассчитаем стоимость партии с&nbsp;доставкой.
+          </p>
+
+          <div class="office-list">
+            <div class="office-card">
+              <div class="office-city">Новосибирск · Офис компании</div>
+              <div class="office-addr">ул. Пролетарская, 360</div>
+              <div class="office-hours">с 8:00 до 17:00 (вых.: сб, вс, пн)</div>
+              <div class="office-links">
+                <a href="tel:+73833090909">8 (383) 309-09-09</a>
+                <a href="mailto:alensio@alensio.ru">alensio@alensio.ru</a>
+              </div>
+            </div>
+
+            <div class="office-card">
+              <div class="office-city">Новосибирск · Салон (2ГИС ★ 4.7)</div>
+              <div class="office-addr">Северный проезд, 12/31, 2 этаж</div>
+              <div class="office-hours">Ежедневно с 10:00 до 19:00</div>
+              <div class="office-links">
+                <a href="tel:88006004999">8 (800) 600-49-99</a>
+                <a href="https://2gis.ru/novosibirsk/firm/141266769699960" target="_blank" rel="noopener">Открыть в&nbsp;2ГИС</a>
+              </div>
+            </div>
+
+            <div class="office-card">
+              <div class="office-city">Москва · Филиал компании</div>
+              <div class="office-addr">ул. Производственная, 11, стр. 6</div>
+              <div class="office-hours">с 8:00 до 17:00 (вых.: сб, вс, пн)</div>
+              <div class="office-links">
+                <a href="tel:+79777777754">8 (977) 777-77-54</a>
+                <a href="mailto:msk@alensio.ru">msk@alensio.ru</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="messenger-row">
+            <a class="social-pill" href="https://max.ru/u/f9LHodD0cOIDbuZrRtsJ0AjDJizPSGPMC43tj3aSmsNg4WjqvjOIpJQEFOM" target="_blank" rel="noopener">MAX</a>
+            <a class="social-pill" href="https://t.me/alensio_nsk" target="_blank" rel="noopener">Telegram</a>
+            <a class="social-pill" href="https://vk.com/alensio_nsk" target="_blank" rel="noopener">ВКонтакте</a>
+            <a class="social-pill" href="https://ok.ru/alensio" target="_blank" rel="noopener">Одноклассники</a>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3 class="form-title">Запросить расчёт или&nbsp;прайс-лист</h3>
+          <p class="form-sub">Оставьте контакт&nbsp;— менеджер уточнит партию и&nbsp;подберёт оптимальную цену (розница, опт или&nbsp;крупный опт).</p>
+
+          <form id="request-form" novalidate>
+            <div class="field">
+              <label for="f-name">Ваше имя</label>
+              <input id="f-name" name="name" type="text" placeholder="Например, Алексей" autocomplete="name" />
+            </div>
+
+            <div class="field">
+              <label for="f-phone">Телефон *</label>
+              <input id="f-phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required />
+              <span class="field-error" id="phone-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="f-city">Город доставки</label>
+              <input id="f-city" name="city" type="text" placeholder="Новосибирск, Москва или другой регион" autocomplete="address-level2" />
+            </div>
+
+            <div class="field">
+              <label for="f-interest">Что интересует</label>
+              <textarea id="f-interest" name="interest" rows="3" placeholder="Модель кресла или стула, количество, пожелания по обивке"></textarea>
+            </div>
+
+            <button class="btn btn-primary btn-block btn-lg" type="submit">Отправить заявку</button>
+
+            <p class="form-note">
+              Или позвоните бесплатно по&nbsp;России: <a href="tel:88006004999">8 (800) 600-49-99</a>
+            </p>
+          </form>
+
+          <div class="form-success" id="form-success" hidden role="status">
+            <div class="success-icon" aria-hidden="true">✓</div>
+            <h4>Заявка сформирована</h4>
+            <p id="form-success-text">Спасибо за обращение. В рабочей версии сайта запрос передаётся менеджеру «Аленсио».</p>
+            <button class="btn btn-outline btn-sm" type="button" id="form-reset">Отправить ещё одну</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-name">Аленсио</div>
+        <p class="footer-copy">Мебельная фабрика · Офисные кресла, стулья и&nbsp;мебель от&nbsp;производителя</p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:+73833090909">8 (383) 309-09-09</a>
+        <a href="tel:88006004999">8 (800) 600-49-99</a>
+        <a href="mailto:alensio@alensio.ru">alensio@alensio.ru</a>
+      </div>
+      <div class="footer-meta">
+        <span>alensio.ru</span>
+        <span>Новосибирск · Москва</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
