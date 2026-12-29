@@ -288,15 +288,39 @@
   const lenVal = $('#lenVal');
   const calcSum = $('#calcSum');
   const calcAvg = $('#calcAvg');
+  const calcIncl = $('#calcIncl');
+  const levelBar = $('#levelBar');
   const calcToForm = $('#calcToForm');
   let calcState = null;
+
+  const CLASS_SPECS = {
+    'Базовый': [
+      'Фасады: ЛДСП Egger / Kronospan, МДФ-плёнка ПВХ',
+      'Корпус: ЛДСП Egger / Kronospan',
+      'Фурнитура: GTV, Boyard',
+      'Столешница: влагостойкая постформинг под ваш бюджет'
+    ],
+    'Комфорт': [
+      'Фасады: МДФ-эмаль, пластик AGT, крашеные фасады',
+      'Корпус: ЛДСП Egger',
+      'Фурнитура: с доводчиками Boyard / Blum',
+      'Столешница: HPL-компакт или искусственный камень'
+    ],
+    'Премиум': [
+      'Фасады: Fenix soft-touch, эмаль, AL-профиль со стеклом',
+      'Корпус: ЛДСП Egger премиум-декор',
+      'Фурнитура: Blum (включая Aventos), ручки Gola',
+      'Столешница: искусственный камень или HPL-компакт'
+    ]
+  };
 
   function updateCalc() {
     const len = parseFloat(lenRange.value);
     const clsInput = $('input[name="cls"]:checked');
     const topInput = $('input[name="top"]:checked');
-    const rate = parseFloat(clsInput.value);
+    const rate = parseFloat(clsInput.value) || 32000;
     const clsName = clsInput.dataset.name;
+    const clsLevel = parseInt(clsInput.dataset.level || '2', 10);
     const coef = parseFloat(topInput.value);
     const topName = topInput.dataset.name;
 
@@ -308,7 +332,23 @@
 
     lenVal.textContent = lenStr + ' п.м.';
     calcSum.textContent = 'от ' + fmt(low) + ' до ' + fmt(high) + ' ₽';
-    calcAvg.textContent = lenStr + ' п.м. · класс «' + clsName + '» · ' + topName + '.';
+    calcAvg.textContent = lenStr + ' п.м. · класс «' + clsName + '» · ' + topName + ' (ориентир по реализованным проектам).';
+
+    if (calcIncl && CLASS_SPECS[clsName]) {
+      calcIncl.textContent = '';
+      CLASS_SPECS[clsName].forEach((txt) => {
+        const li = document.createElement('li');
+        li.textContent = txt;
+        calcIncl.appendChild(li);
+      });
+    }
+    if (levelBar) {
+      const bars = $$('i', levelBar);
+      bars.forEach((el, idx) => {
+        el.style.opacity = idx < clsLevel ? '1' : '0.22';
+        el.style.background = idx < clsLevel ? '#D9141F' : 'rgba(255,255,255,.35)';
+      });
+    }
 
     /* Заливка трека слайдера */
     const pct = ((len - lenRange.min) / (lenRange.max - lenRange.min)) * 100;

@@ -480,29 +480,30 @@ input[type=range]::-moz-range-thumb{
   border-bottom:1px solid rgba(217,20,31,.35);white-space:nowrap;
 }
 .promo__link:hover{border-color:var(--red)}
-.promo--accent{background:linear-gradient(150deg,#1B1517 0%,#2A1D1A 100%);border-color:#2A1D1A;color:#fff}
-.promo--accent .promo__tag{background:rgba(216,180,126,.18);color:var(--gold-2)}
-.promo--accent .promo__val{color:var(--gold-2)}
-.promo--accent p,.promo--accent .promo__foot small{color:rgba(255,255,255,.66)}
-.promo--accent .promo__foot{border-color:rgba(255,255,255,.16)}
-.promo--accent .promo__link{color:var(--gold-2);border-color:rgba(216,180,126,.45)}
+.promo--accent{background:linear-gradient(150deg,#FFF6F5 0%,#FDECEC 100%);border:1.5px solid rgba(217,20,31,.38);color:var(--ink)}
+.promo--accent .promo__tag{background:var(--red);color:#fff}
+.promo--accent .promo__val{color:var(--red)}
+.promo--accent p,.promo--accent .promo__foot small{color:var(--ink-2)}
+.promo--accent .promo__foot{border-color:rgba(217,20,31,.2)}
+.promo--accent .promo__link{color:var(--red);border-color:rgba(217,20,31,.45)}
 
 /* ==========================================================================
    ОТЗЫВЫ
    ========================================================================== */
-.reviews{display:grid;grid-template-columns:320px 1fr;gap:16px}
+h1,h2,h3{text-wrap:balance}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
 .rsum{
-  grid-row:span 2;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
-  background:var(--ink);color:#fff;border-radius:22px;padding:28px 26px;
+  grid-column:1/-1;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;
+  background:#fff;color:var(--ink);border:1px solid #E7DDD3;border-radius:22px;padding:22px 28px;box-shadow:var(--shadow-sm);
 }
-.rsum__num{font-family:var(--ff-display);font-weight:700;font-size:56px;line-height:1;letter-spacing:-.03em;color:var(--gold-2)}
-.rsum__stars{display:flex;gap:4px;margin-top:12px;color:var(--gold-2)}
-.rsum__cap{margin-top:10px;font-size:14.5px;color:rgba(255,255,255,.78);line-height:1.5}
-.rsum__stats{display:flex;gap:22px;margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);width:100%}
-.rsum__stats b{display:block;font-family:var(--ff-display);font-weight:600;font-size:19px}
-.rsum__stats span{font-size:12px;color:rgba(255,255,255,.55)}
-.rsum__link{margin-top:22px;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:3px}
-.rsum__link:hover{color:var(--gold-2);border-color:var(--gold-2)}
+.rsum__num{font-family:var(--ff-display);font-weight:700;font-size:44px;line-height:1;letter-spacing:-.03em;color:var(--red)}
+.rsum__stars{display:flex;gap:4px;margin-top:0;color:#E59A18}
+.rsum__cap{margin-top:0;font-size:14.5px;color:var(--ink-2);line-height:1.4;max-width:260px}
+.rsum__stats{display:flex;gap:24px;margin-top:0;padding:0 24px;border-top:0;border-left:1px solid var(--line);border-right:1px solid var(--line);width:auto}
+.rsum__stats b{display:block;font-family:var(--ff-display);font-weight:700;font-size:20px;color:var(--ink)}
+.rsum__stats span{font-size:12px;color:var(--muted)}
+.rsum__link{margin-top:0;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--red);text-decoration:none;border-bottom:1px solid rgba(217,20,31,.35);padding-bottom:3px;white-space:nowrap}
+.rsum__link:hover{color:var(--red-700);border-color:var(--red)}
 .review{
   display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 20px;
 }
@@ -679,15 +680,18 @@ input[type=range]::-moz-range-thumb{
   .nav{top:62px;max-height:calc(100vh - 62px)}
   body{padding-bottom:80px}
   .mbar{display:grid}
-  .hero__grid{padding:24px 0 30px;gap:26px}
-  .hero h1{font-size:29px;margin-top:14px}
-  .hero__lead{font-size:15.5px;margin-top:14px}
-  .hero__cta{margin-top:20px}
-  .hero__cta .btn{padding:14px 20px;font-size:14.5px}
-  .hero__facts{gap:18px;margin-top:24px;padding-top:18px;justify-content:space-between}
-  .hero__facts b{font-size:19px}
-  .hero__facts span{font-size:11.5px}
-  .hero__collage{height:300px;gap:10px;border-radius:18px}
+  .hero__grid{padding:14px 0 24px;gap:16px}
+  .chip{font-size:11.5px;padding:6px 11px;white-space:nowrap}
+  .hero h1{font-size:26px;line-height:1.08;margin-top:10px}
+  .hero__lead{font-size:14px;line-height:1.45;margin-top:10px}
+  .hero__cta{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .hero__cta .btn{padding:12px 10px;font-size:13px;width:100%;justify-content:center}
+  .hero__facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;padding-top:12px}
+  .hero__facts b{font-size:17px}
+  .hero__facts span{font-size:10.5px;line-height:1.25}
+  .hero__collage{height:215px;gap:8px;border-radius:16px}
+  .hero__badges{margin-top:10px;gap:6px}
+  .badge{font-size:11.5px;padding:6px 10px}
   .card__price--ask{display:none}
   .card__foot{flex-direction:row;justify-content:space-between;align-items:center}
   .bcard{min-height:0}
@@ -758,15 +762,15 @@ input[type=range]::-moz-range-thumb{
   .photo-cta__btn .btn{width:100%}
   .promos{grid-template-columns:1fr}
   .reviews{grid-template-columns:1fr}
-  .rsum{grid-column:auto;flex-direction:column;align-items:flex-start;gap:12px}
-  .rsum__stats{margin-top:12px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16);width:100%}
+  .rsum{grid-column:auto;flex-direction:column;align-items:flex-start;gap:12px;padding:18px 18px}
+  .rsum__stats{margin-top:4px;padding:12px 0 0;border:0;border-top:1px solid var(--line);width:100%}
   .form{grid-template-columns:1fr}
   .cinfo__grid,.offices{grid-template-columns:1fr}
   .lead{padding:20px 18px}
   .footer__grid{grid-template-columns:1fr;gap:26px}
   .footer{padding:40px 0 26px}
-  .section{padding:40px 0}
-  .calc{padding:48px 0}
+  .section{padding:34px 0}
+  .calc{padding:42px 0}
   .proj-more{flex-direction:column}
   .proj-more .btn{width:100%}
 }
