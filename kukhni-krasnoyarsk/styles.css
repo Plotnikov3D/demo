@@ -169,7 +169,7 @@ ul{margin:0;padding:0;list-style:none}
 .hero__collage{
   display:grid;grid-template-columns:1.22fr 1fr;grid-template-rows:1fr 1fr;gap:14px;height:500px;
 }
-.hm{position:relative;overflow:hidden;border-radius:22px;box-shadow:var(--shadow);background:var(--soft)}
+.hm{margin:0;position:relative;overflow:hidden;border-radius:22px;box-shadow:var(--shadow);background:var(--soft)}
 .hm img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .hm:hover img{transform:scale(1.04)}
 .hm--big{grid-row:span 2}
@@ -689,9 +689,8 @@ h1,h2,h3{text-wrap:balance}
   .hero__facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;padding-top:12px}
   .hero__facts b{font-size:17px}
   .hero__facts span{font-size:10.5px;line-height:1.25}
-  .hero__collage{height:215px;gap:8px;border-radius:16px}
-  .hero__badges{margin-top:10px;gap:6px}
-  .badge{font-size:11.5px;padding:6px 10px}
+  .hero__collage{height:240px;gap:10px;border-radius:16px}
+  .hero__badges{display:none}
   .card__price--ask{display:none}
   .card__foot{flex-direction:row;justify-content:space-between;align-items:center}
   .bcard{min-height:0}
@@ -702,7 +701,6 @@ h1,h2,h3{text-wrap:balance}
   .photo-cta__img{height:110px}
   .footer__grid{grid-template-columns:1fr 1fr}
   .footer__brand,.footer__contacts{grid-column:span 2}
-  .hero__collage{height:250px}
   .bcard--photo{min-height:240px}
   .promo{padding:14px 16px 12px}
   .promo h3{font-size:16px;margin-top:10px}
